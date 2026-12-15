@@ -11,3 +11,14 @@ Fecha de diseño: 14 de diciembre de 2026. Decisiones académicas del plan que a
 | DEC-05 | Repositorio público y sin datos personales | Requisito de entrega; no publicar evidencias identificables | Revisión humana de publicación |
 
 No hay resultados que respalden todavía la intervención. Conservar historia y registrar nuevas decisiones al obtener evidencia.
+
+## Evolución 2.0 — 14 de diciembre de 2026
+
+| ID | Decisión | Justificación y alternativa | Revisión |
+|---|---|---|---|
+| DEC-06 | Ampliar la visión a diez categorías y tres tipos de solicitud | Acepté la evolución de daños a participación y prevención; conservo un prototipo simple | Validar el catálogo |
+| DEC-07 | Demostrar prioridad transparente y mapa ficticio | Mejor que prometer IA predictiva o seguimiento real; excluir sensibles | Probar reglas y privacidad |
+| DEC-08 | Mantener GPS/foto reales, reputación y predicción como futuro | Evitar captura innecesaria, sesgos y complejidad prematura | Evidencia, permisos y piloto |
+| DEC-09 | Adaptar la muestra de clasificación a dos casos por categoría | Cubrir diez categorías manteniendo 20 casos y 90% como criterio previo; no hay resultados | Ratificar protocolo antes de ejecutar |
+
+Las decisiones son de diseño académico, no institucionales. El historial preserva la versión 1.0.

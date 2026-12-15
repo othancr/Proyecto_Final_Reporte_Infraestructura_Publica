@@ -1,20 +1,20 @@
 # Flujo propuesto
 
-**Diseño conceptual**, no proceso institucional aprobado.
+Diseño conceptual, no proceso institucional aprobado.
 
 ```mermaid
 flowchart TD
- A["Daño no urgente"] --> B["Formulario común"]
- B --> C["Categoría, ubicación, descripción"]
- C --> D{"Datos suficientes"}
- D -->|No| C
- D -->|Sí| E["Código y estado recibido"]
- E --> F["Orientación y revisión humana"]
- F --> G{"Competencia confirmada"}
- G -->|No| F
- G -->|Sí| H["Remisión y atención"]
- H --> I["Estado actualizado por responsable"]
- I --> J["Cierre verificado"]
+ A["Situación no urgente"] --> B["Tipo, categoría y ubicación"]
+ B --> C["Revisar coincidencias"]
+ C --> D["Código y estado recibido"]
+ D --> E{"¿Solicitud sensible?"}
+ E -->|Sí| F["Consulta restringida"]
+ E -->|No| G["Mapa colectivo minimizado"]
+ D --> H["Prioridad sugerida y orientación"]
+ H --> I["Revisión humana de competencia"]
+ I --> J["Atención o evaluación de propuesta"]
+ J --> K["Estado y cierre verificables"]
+ K -.-> L["Análisis agregado futuro"]
 ```
 
-Intención: separar la interfaz de la responsabilidad institucional. [Prototipo](prototipo.html) reproduce solo registro y seguimiento ficticio, no la remisión real.
+El mapa, los estados y la prioridad se demuestran con datos ficticios. No se efectúa remisión institucional. Ver [prototipo](prototipo.html).

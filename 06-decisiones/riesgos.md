@@ -13,3 +13,13 @@ Priorización cualitativa propuesta; no probabilidades medidas.
 | R-07 | Reporte de urgencia por un canal inadecuado | Crítica | Advertir que no atiende emergencias; redirigir a canales oficiales |
 
 Todos abiertos; medidas de demo no prueban seguridad en producción.
+
+## Riesgos adicionales de 2.0
+
+| ID | Riesgo | Prioridad | Mitigación propuesta |
+|---|---|---|---|
+| R-08 | Exponer denuncias o ubicaciones sensibles en mapa público | Crítica | Excluir sensibles; minimizar y controlar acceso |
+| R-09 | Prioridad sesgada o subestimación de riesgo | Crítica | Reglas explicables, revisión humana, canal oficial para urgencias |
+| R-10 | Incentivos perversos y sesgo de datos | Alta | Reputación y predicción futuras; no privilegiar por volumen ni puntuación |
+
+Riesgos abiertos, no incidentes observados.

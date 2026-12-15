@@ -11,3 +11,14 @@
 | APR-05 | Menor tiempo no implica mejor resolución. | Medir éxito, exactitud y protección además del tiempo. |
 
 Son aprendizajes de razonamiento asistido por IA, no hallazgos de investigación con usuarios. Ver [decisiones](../06-decisiones/registro-decisiones.md).
+
+## Aprendizajes de diseño — versión 2.0
+
+| ID | Aprendizaje | Consecuencia |
+|---|---|---|
+| APR-06 | Incidencias, denuncias y propuestas tienen objetivos diferentes. | Diferenciar tipo, tratamiento y cierre. |
+| APR-07 | Un mapa público puede exponer situaciones sensibles. | Excluir denuncias y categorías sensibles; usar zonas ficticias. |
+| APR-08 | Más reportes no equivalen a más daños. | Evitar sesgo por participación y no implementar predicción sin históricos. |
+| APR-09 | Priorizar por reglas no es predecir ni decidir oficialmente. | Explicar pesos, aplicar revisión humana y no tramitar urgencias. |
+
+Son reflexiones de diseño asistidas por IA, no resultados empíricos.

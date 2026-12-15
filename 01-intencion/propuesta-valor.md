@@ -1,14 +1,19 @@
 # Propuesta de valor
 
-**InfraReporte** propone un formulario digital común para que ciudadanos describan un daño, seleccionen su categoría y ubicación, obtengan un identificador y consulten su estado.
+Con InfraReporte, propongo transformar la manera en que los ciudadanos reportan incidencias y solicitan mejoras en sus comunidades, mediante una plataforma digital unificada que facilite la geolocalización, clasificación, priorización y seguimiento de los reportes.
 
-| Característica | Valor esperado |
-|---|---|
-| Entrada común y lenguaje sencillo | Menor esfuerzo para localizar el canal |
-| Ubicación y categoría estructuradas | Información más útil para revisar el caso |
-| Orientación por reglas y revisión humana | Menos remisiones incorrectas |
-| Identificador y estados | Mayor transparencia del seguimiento |
+Mi objetivo es fortalecer la participación ciudadana, promover la transparencia institucional y facilitar una gestión más eficiente y preventiva de los servicios públicos, utilizando la información como fundamento para la toma de decisiones.
 
-Beneficiarios potenciales: ciudadanos, equipos de atención y mantenimiento. Los beneficios no están medidos. Riesgos: exclusión digital, datos de ubicación, duplicidad y expectativas falsas. Mantener opciones no digitales; no publicar ubicaciones de personas ni fotografías identificables.
+| Característica | Valor esperado | Alcance 2.0 |
+|---|---|---|
+| Catálogo y tres tipos de solicitud | Canal más claro | Demo |
+| Ubicación estructurada | Datos útiles para revisión | Cuadrícula ficticia; GPS y foto futuros |
+| Priorización por reglas | Orientar atención según riesgo, afectación y antigüedad | Simulada; requiere revisión humana |
+| Código y estados | Transparencia | Simulados; tiempo real futuro |
+| Mapa y alerta de coincidencia | Visibilidad y menos duplicados | Mapa ficticio, sin sensibles |
+| Estadísticas agregadas | Aprender sobre recurrencias | Conteos de demo, no datos reales |
+| Reputación y análisis predictivo | Participación y prevención | Futuro; validar sesgos, datos y gobernanza |
 
-**Alcance mínimo:** prototipo local demostrativo, sin servidor, integración ni envío real. La geolocalización se representa mediante ubicaciones ficticias; la captura real requeriría permisos y diseño de privacidad.
+Beneficiarios potenciales: ciudadanía y equipos responsables. Los beneficios no están medidos. Mantener alternativas no digitales y acceso equitativo. No premiar volumen de reportes ni usar reputación para negar atención.
+
+[Catálogo](catalogo-reportes.md) · [Hoja de ruta](../05-seguimiento/hoja-de-ruta.md) · [Prototipo](../07-visualizaciones/prototipo.html).

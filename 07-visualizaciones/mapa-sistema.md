@@ -3,15 +3,17 @@
 ```mermaid
 flowchart TD
  A["Información dispersa"] -.-> B["Esfuerzo de búsqueda"]
- B -.-> C["Reporte incompleto o mal dirigido"]
+ B -.-> C["Solicitud incompleta o duplicada"]
  C -.-> D["Reintentos e incertidumbre"]
  D -.-> B
- I["Entrada común"] -.-> J["Datos estructurados"]
- J -.-> K["Revisión de competencia"]
- K -.-> L["Seguimiento verificable"]
- M["Acuerdos y recursos"] -.-> K
- M -.-> L
+ I["Entrada común"] -.-> J["Clasificación y datos estructurados"]
+ J -.-> K["Orientación y prioridad sugerida"]
+ K -.-> L["Revisión y seguimiento"]
+ M["Acuerdos y recursos"] -.-> L
  N["Privacidad y accesibilidad"] -.-> I
+ L -.-> P["Datos agregados de recurrencias"]
+ P -.-> Q["Planificación preventiva futura"]
+ Q -.-> R["Menor recurrencia esperada"]
 ```
 
-Las flechas discontinuas indican mecanismos hipotéticos. El reporte no equivale a reparación. Contrastar con [hipótesis](../01-intencion/hipotesis.md) y [riesgos](../06-decisiones/riesgos.md).
+Flechas discontinuas: mecanismos hipotéticos. El último tramo no está implementado ni validado. [Hipótesis](../01-intencion/hipotesis.md) · [Hoja de ruta](../05-seguimiento/hoja-de-ruta.md).

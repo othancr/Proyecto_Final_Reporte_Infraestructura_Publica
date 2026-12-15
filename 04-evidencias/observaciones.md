@@ -13,3 +13,7 @@ Instrucciones del proyecto final SINT-756, Universidad CENFOTEC (documento de in
 Investigar canales existentes, competencias territoriales, formatos de recepción, estado del reporte y barreras de accesibilidad mediante fuentes oficiales y consultas autorizadas. No se han documentado fuentes externas que validen el problema ni acuerdos institucionales. No afirmar prevalencia o ausencia de soluciones.
 
 [Entrevistas](entrevistas.md) · [Backlog](../05-seguimiento/backlog.md).
+
+## OBS-02
+
+**Naturaleza:** ampliación de mi planteamiento, 14 de diciembre de 2026. Propuse diez categorías, geolocalización, priorización, seguimiento, mapa, reputación y análisis predictivo. La propuesta fue discutida con IA y acepté una evolución incremental 2.0. No es evidencia de demanda ni de funcionamiento institucional. Ver [catálogo](../01-intencion/catalogo-reportes.md).

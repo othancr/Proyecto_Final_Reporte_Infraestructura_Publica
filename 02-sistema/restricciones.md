@@ -1,10 +1,10 @@
 # Restricciones
 
-- Alcance académico: prototipo sin envío, servidor, almacenamiento persistente ni credenciales.
-- Datos de prueba inventados y rotulados como demostración; no introducir direcciones, nombres o imágenes reales.
-- Ubicación ficticia por selección; eventual captura real solo con permiso, minimización y alternativa manual.
-- No asignar competencias automáticamente por categoría; casos ambiguos requieren revisión.
-- No prometer tiempos de reparación. Las urgencias deben ir a canales oficiales pertinentes.
-- Diseñar opción accesible y no digital; validar costos y capacidad antes de un piloto.
+- Alcance académico: demo local, sin servidor, envío, almacenamiento persistente ni datos personales. No usar para emergencias.
+- Ubicación ficticia en cuadrícula; GPS real y fotografía opcional futuros con consentimiento, alternativa manual, permisos y minimización.
+- Competencia y prioridad deben validarse por personas autorizadas. No prometer asignación ni tiempos de atención.
+- Las denuncias, seguridad y bienestar animal no aparecen en mapa colectivo. No publicar acusaciones, fotos, direcciones ni ubicaciones de personas.
+- Los estados son simulados; en producción se requieren responsables, control de acceso y fuente de actualización.
+- Mantener accesibilidad y alternativa no digital. Reputación futura sin privilegios de atención; predicción futura solo con datos adecuados y revisión de sesgos.
 
-Ver [riesgos](../06-decisiones/riesgos.md).
+[Reglas de prioridad](priorizacion.md) · [Riesgos](../06-decisiones/riesgos.md).

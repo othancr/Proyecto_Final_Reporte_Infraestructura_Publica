@@ -1,14 +1,15 @@
 # Intención de transformación
 
-Pasar de una búsqueda dispersa de canales de reporte a un proceso común, orientado y trazable, que facilite la coordinación entre ciudadanos y entidades responsables.
+Quiero pasar de solicitudes dispersas y respuestas potencialmente reactivas a una gestión orientada, trazable y progresivamente preventiva de los servicios públicos, con participación ciudadana.
 
 | Actual (patrón hipotético) | Deseado (propuesta) |
 |---|---|
-| Ciudadano busca dónde reportar | Entrada única accesible |
-| Ubicación y categoría variables | Datos mínimos estructurados |
-| Competencia institucional incierta | Orientación inicial y revisión humana |
-| Seguimiento difícil | Identificador y estado consultable |
+| Búsqueda de canales separados | Entrada común accesible |
+| Datos y ubicación variables | Clasificación y ubicación estructuradas |
+| Competencia incierta | Orientación y revisión humana |
+| Seguimiento difícil | Código y estados verificables |
+| Información dispersa de incidencias | Datos agregados para identificar recurrencias y planificar |
 
-La transformación exige acuerdos, responsables y actualizaciones institucionales; una interfaz por sí sola no repara infraestructura. No se ha implementado.
+Propongo tres niveles de madurez: reportar, gestionar y prevenir. La transformación requiere acuerdos, recursos y actualizaciones institucionales; una interfaz no resuelve por sí sola los problemas. La prevención es visión futura, no capacidad predictiva implementada.
 
 Ver [valor](propuesta-valor.md) y [flujo propuesto](../07-visualizaciones/flujo-propuesto.md).

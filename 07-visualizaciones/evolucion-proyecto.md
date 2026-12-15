@@ -2,11 +2,11 @@
 
 ```mermaid
 flowchart LR
- A["Problema planteado"] --> B["Formulario común"]
- B --> C["Prototipo con datos ficticios"]
- C --> D["Pruebas propuestas"]
- D -.-> E["Evidencia futura"]
- E -.-> F["Adaptar o considerar piloto"]
+ A["1.0: cuatro categorías y código"] --> B["2.0: diez categorías y tres tipos"]
+ B --> C["Prioridad, mapa y seguimiento simulado"]
+ C -.-> D["Pruebas y acuerdos autorizados"]
+ D -.-> E["Piloto institucional"]
+ E -.-> F["Prevención basada en datos"]
 ```
 
-Los primeros cuatro nodos describen diseño documental; los últimos son pasos condicionados. Ver [tablero de seguimiento](dashboard.html) y [estado](../05-seguimiento/estado-proyecto.md).
+Los tres primeros nodos son entregables de diseño. Los siguientes requieren evidencia y autorización; no son resultados. [Hoja de ruta](../05-seguimiento/hoja-de-ruta.md).

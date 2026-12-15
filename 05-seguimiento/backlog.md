@@ -20,3 +20,12 @@
 - ¿Qué costo y recursos exigiría mantener el catálogo y resolver casos?
 
 No se asumen permisos, fechas de pilotaje ni resultados.
+
+## Evolución 2.0
+
+| ID | Actividad | Prioridad | Estado |
+|---|---|---|---|
+| BL-09 | Ampliar catálogo, tipos, prioridad y mapa ficticio | Alta | Diseño y demo 2.0 |
+| BL-10 | Validar reglas, sensibilidad, duplicidad y tratamiento de urgencias | Crítica | Pendiente de validación humana/institucional |
+| BL-11 | Diseñar GPS con consentimiento, foto y actualización institucional | Alta | Futuro condicionado a piloto |
+| BL-12 | Investigar reputación y análisis predictivo con datos adecuados | Media | Futuro, no implementado |
