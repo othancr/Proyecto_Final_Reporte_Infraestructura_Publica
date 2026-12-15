@@ -18,8 +18,18 @@ Todos abiertos; medidas de demo no prueban seguridad en producción.
 
 | ID | Riesgo | Prioridad | Mitigación propuesta |
 |---|---|---|---|
-| R-08 | Exponer denuncias o ubicaciones sensibles en mapa público | Crítica | Excluir sensibles; minimizar y controlar acceso |
+| R-08 | Exponer denuncias o ubicaciones sensibles en mapa público | Crítica | Excluir sensibles; minimizar y controlar acceso. En 2.0 reclasificar el tipo podía eludir el filtro; también había subcategorías de seguridad fuera de su categoría. La corrección 2.1 y sus pruebas se documentan en restricciones. |
 | R-09 | Prioridad sesgada o subestimación de riesgo | Crítica | Reglas explicables, revisión humana, canal oficial para urgencias |
 | R-10 | Incentivos perversos y sesgo de datos | Alta | Reputación y predicción futuras; no privilegiar por volumen ni puntuación |
 
 Riesgos abiertos, no incidentes observados.
+
+## Riesgos identificados en la revisión 2.1
+
+| ID | Riesgo | Prioridad | Mitigación propuesta |
+|---|---|---|---|
+| R-11 | Ampliar de cuatro a diez categorías sin evidencia nueva de demanda | Alta | Validar primero cuatro casos originales, reconsiderar alcance con BL-13 y OBS-02 |
+| R-12 | Circularidad de revisión IA-IA, falsa independencia | Alta | Conservar crítica como insumo, buscar revisión humana externa y fuentes independientes |
+| R-13 | Sesgo de quien diseña, facilita y evalúa tareas | Alta | Congelar protocolos, contrabalancear tareas, separar roles y documentar falta de independencia |
+
+El riesgo residual de privacidad permanece abierto incluso con pruebas técnicas de la demo.

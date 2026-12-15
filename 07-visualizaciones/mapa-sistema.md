@@ -13,7 +13,7 @@ flowchart TD
  N["Privacidad y accesibilidad"] -.-> I
  L -.-> P["Datos agregados de recurrencias"]
  P -.-> Q["Planificación preventiva futura"]
- Q -.-> R["Menor recurrencia esperada"]
+ Q -.-> R["Posible reducción de recurrencias por investigar"]
 ```
 
-Flechas discontinuas: mecanismos hipotéticos. El último tramo no está implementado ni validado. [Hipótesis](../01-intencion/hipotesis.md) · [Hoja de ruta](../05-seguimiento/hoja-de-ruta.md).
+Flechas discontinuas: mecanismos hipotéticos. El último tramo no está implementado ni validado; no tiene hipótesis formal ni indicador específico. La coordinación depende de acuerdos, recursos y seguimiento verificable (IND-06). [Hipótesis](../01-intencion/hipotesis.md) · [Hoja de ruta](../05-seguimiento/hoja-de-ruta.md).

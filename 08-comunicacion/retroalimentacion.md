@@ -22,6 +22,18 @@ Las revisiones críticas fueron asistidas por IA; no sustituyen retroalimentaci�
 | ¿Coincidencia significa duplicado? | Misma zona y subcategoría no prueban identidad | Aviso orientativo, sin bloqueo automático |
 | ¿Más reportes prueban mayor necesidad? | Sesgo por participación y acceso | Estadísticas ficticias; reputación y predicción futuras |
 
+## Revisión adicional 2.1 — 14 de diciembre de 2026
+
+Compartí con ChatGPT una revisión de otra IA y autoricé una iteración acotada. La revisión cuestionó la afirmación categórica del problema, la cadena entre interfaz y transformación, las muestras, el alcance ampliado sin evidencia, la duplicidad y el filtro de sensibilidad. Los grupos A, B y C responden a estos hallazgos; no se incorporan nuevas hipótesis ni se ejecutan experimentos. El contraste entre IAs no equivale a una validación independiente. La revisión humana previa corresponde a 2.0, no a 2.1.
+
+| Hallazgo | Respuesta 2.1 |
+|---|---|
+| Problema no validado y duplicidad potencial | Cautela explícita; BL-13 y BL-04 antes de ampliar |
+| Hipótesis de interfaz frente a transformación | Alcance delimitado; IND-06 sin hipótesis formal; prevención futura |
+| Criterios y muestras exploratorias | Protocolos precisados, umbrales intactos e intervalos hipotéticos |
+| Crecimiento de alcance, circularidad y sesgo | Alternativa de cuatro categorías y riesgos R-11, R-12 y R-13 |
+| Sensibilidad al cambiar tipo | Corrección técnica de grupo C y pruebas de regresión |
+
 ## Retroalimentación externa
 
 No se han registrado comentarios de docentes, ciudadanos ni entidades para este proyecto. No inventar retroalimentación de una exposición o entrevistas.

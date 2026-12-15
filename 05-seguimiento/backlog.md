@@ -35,5 +35,10 @@ No se asumen permisos, fechas de pilotaje ni resultados.
 | BL-10 | Validar reglas, sensibilidad, duplicidad y tratamiento de urgencias | Crítica | Validación institucional futura |
 | BL-11 | Diseñar GPS con consentimiento, foto y actualización institucional | Alta | Futuro condicionado a piloto |
 | BL-12 | Investigar reputación y análisis predictivo con datos adecuados | Media | Futuro, no implementado |
+| BL-13 | Validar primero la fricción de descubrimiento del canal | Crítica | Idea futura prioritaria; no diseñada como protocolo formal ni ejecutada |
+
+### EXP-004 — idea reservada de investigación futura
+
+No integra el portafolio formal: referencia propuesta a BL-13. Auditar fuentes oficiales fechadas para cuatro casos originales (bache, luminaria, fuga y edificio público) en dos cantones por seleccionar; registrar canal, competencia, requisitos y posibilidad de seguimiento. Después, si hay consentimiento y referencia clara, explorar con ocho adultos voluntarios cuatro escenarios textuales por persona, máximo cinco minutos por tarea, sin prototipo ni envío real. Registrar tiempo, intentos, canal elegido y conocimiento de seguimiento con códigos anónimos. Las 32 tareas previstas no son independientes; no fijar un umbral definitivo ni declarar resultados todavía. Antes de ejecutar, definir protocolo, reglas de ambigüedad, criterios de éxito y revisar validez. Priorizar este trabajo y BL-04 antes de invertir en ampliar la solución; si el descubrimiento no es el cuello de botella, investigar seguimiento o respuesta.
 
 No se cierran artificialmente actividades de investigación que no se ejecutaron. Se conservan los identificadores y la trazabilidad. [Hoja de ruta](hoja-de-ruta.md) · [Estado](estado-proyecto.md).

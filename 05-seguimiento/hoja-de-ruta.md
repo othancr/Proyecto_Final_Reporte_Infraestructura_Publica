@@ -8,6 +8,6 @@ Propongo una evolución incremental sin fechas comprometidas ni presupuesto apro
 | 2. Gestionar | Reglas transparentes de prioridad, seguimiento simulado, mapa, coincidencias y conteos de sesión | Catálogo oficial, permisos, estados en tiempo real, integración institucional, prevención de duplicidad y moderación |
 | 3. Prevenir | Visión de análisis descriptivo y recurrencias | Reputación voluntaria sin incentivos al abuso; análisis predictivo validado con históricos suficientes, calidad y equidad; planificación preventiva |
 
-Primero ejecutar pruebas propuestas y validar competencias. Después, si existe evidencia favorable y autorización, considerar piloto limitado. No asumir que más reportes significan más daño: pueden reflejar participación desigual. No asignar recursos exclusivamente por cantidad de reportes.
+Primero explorar el problema de descubrimiento y validar canales existentes (BL-13 y BL-04); luego ejecutar las pruebas de interfaz si procede. La coordinación tiene un indicador propuesto, no hipótesis formal; la prevención no tiene todavía hipótesis ni indicador específico. Después, si existe evidencia favorable y autorización, considerar piloto limitado. No asumir que más reportes significan más daño: pueden reflejar participación desigual. No asignar recursos exclusivamente por cantidad de reportes.
 
 [Estado](estado-proyecto.md) · [Prototipo](../07-visualizaciones/prototipo.html).

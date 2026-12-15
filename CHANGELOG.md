@@ -63,3 +63,7 @@ Si decido continuar el proyecto, validaré el problema, las fuentes oficiales y 
 ## 2026-12-14 — Revisión posterior al cierre: grupo A (2.1)
 
 Contrasté el proyecto con otra IA y autoricé una revisión acotada. Precisé la ausencia de evidencia empírica, la diferencia entre cierre académico y validación, y centralicé el registro de revisión humana de 2.0. La descripción About de GitHub es un ajuste de metadatos separado de los commits; el texto propuesto y su estado se documentan en la revisión 2.1.
+
+### Grupo B — Coherencia metodológica
+
+Conservé H-01 a H-03 y sus umbrales 30%, 80% y 90%, sin resultados ni hipótesis nuevas. Delimité usabilidad inicial y exactitud de orientación, precisé el comparador y la tolerancia de finalización, los roles de referencia y los límites estadísticos. Incorporé la alternativa de mantener cuatro categorías y los riesgos R-11 a R-13. Reservé EXP-004 únicamente como idea futura BL-13; el portafolio formal sigue teniendo tres experimentos no ejecutados. Distinguí la visión institucional y preventiva de lo que puede probar la interfaz.
