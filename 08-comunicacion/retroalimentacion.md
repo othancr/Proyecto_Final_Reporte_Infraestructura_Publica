@@ -10,6 +10,16 @@
 | ¿Cómo se sabe que ahorra tiempo? | No hay línea base ni usuarios | Diseñar comparación equivalente con referencia validada |
 | ¿Se excluye a personas? | Brecha digital y riesgo de ubicación | Alternativa no digital, accesibilidad y datos ficticios |
 
+## Revisión crítica de la versión 2.0
+
+| Pregunta crítica | Hallazgo | Cambio aplicado |
+|---|---|---|
+| ¿Todas las solicitudes deben ser públicas? | Riesgo de exposición y acusaciones | Excluir denuncias, seguridad y bienestar animal del mapa y conteos colectivos |
+| ¿Una prioridad calculada basta para decidir? | Pesos no validados y posibles falsos negativos | Reglas transparentes, advertencia de peligro inmediato y revisión humana |
+| ¿Una propuesta debe competir con una reparación urgente? | Objetivos y cierre distintos | Evaluación de propuesta sin puntuación de reparación |
+| ¿Coincidencia significa duplicado? | Misma zona y subcategoría no prueban identidad | Aviso orientativo, sin bloqueo automático |
+| ¿Más reportes prueban mayor necesidad? | Sesgo por participación y acceso | Estadísticas ficticias; reputación y predicción futuras |
+
 ## Retroalimentación externa
 
 No se han registrado comentarios de docentes, ciudadanos ni entidades para este proyecto. No inventar retroalimentación de una exposición o entrevistas.

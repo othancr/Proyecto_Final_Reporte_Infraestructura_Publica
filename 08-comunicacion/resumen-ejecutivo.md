@@ -1,11 +1,13 @@
-# Resumen ejecutivo
+# Resumen ejecutivo — InfraReporte 2.0
 
-**InfraReporte** busca facilitar la comunicación de daños en infraestructura pública. Planteo que los ciudadanos pueden tener dificultades para encontrar el canal correcto y conocer el estado del reporte. No se ha cuantificado el problema.
+Planteo que los ciudadanos pueden tener dificultades para identificar canales de reporte, denunciar situaciones no urgentes, solicitar mejoras y conocer el estado de sus solicitudes. La magnitud del problema está pendiente de validar.
 
-Propongo una entrada común con categoría, descripción, ubicación y código de seguimiento. Una orientación inicial debe verificarse con la entidad competente. La eventual coordinación institucional, no solo el formulario, sería la transformación.
+Propongo una plataforma de participación ciudadana con diez categorías y tres tipos de solicitud. Mi intención es evolucionar de reportes dispersos a una gestión orientada, trazable y progresivamente preventiva. La coordinación institucional, no solo la interfaz, sería la transformación.
 
-Se diseñó una demostración local sin datos personales, GPS real ni envío, y tres pruebas para evaluar ahorro de tiempo, finalización sin ayuda y exactitud de clasificación y orientación. Los umbrales propuestos son 30%, 80% y 90%, respectivamente. Ningún experimento ha sido ejecutado.
+La demo incluye 49 subcategorías, ubicación ficticia, prioridad explicable por reglas, mapa de incidencias no sensibles, aviso de posibles coincidencias, código, seguimiento y estadísticas simuladas. No usa GPS ni fotos reales, no envía reportes y no almacena datos al recargar. La reputación, predicción y actualización institucional en tiempo real son desarrollos futuros.
 
-**Decisión solicitada:** respaldar una validación acotada del problema y de la propuesta, no desplegar una plataforma oficial. Priorizar la revisión de competencias, privacidad, inclusión y viabilidad operativa.
+Mantengo tres hipótesis y experimentos pendientes: reducir 30% el tiempo sin deteriorar finalización, lograr 80% de finalización sin ayuda y 90% de clasificación y orientación correctas. Son criterios propuestos, no resultados.
 
-[Prototipo](../07-visualizaciones/prototipo.html) · [Presentación](presentacion.html) · [Estado](../05-seguimiento/estado-proyecto.md).
+**Decisión solicitada:** respaldar la validación del problema, reglas, competencias, privacidad y accesibilidad antes de un piloto. No solicito desplegar una plataforma oficial.
+
+[Catálogo](../01-intencion/catalogo-reportes.md) · [Prototipo](../07-visualizaciones/prototipo.html) · [Presentación](presentacion.html) · [Hoja de ruta](../05-seguimiento/hoja-de-ruta.md).

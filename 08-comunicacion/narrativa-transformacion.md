@@ -1,15 +1,13 @@
-# Narrativa de transformación
+# Narrativa de transformación — 2.0
 
-**Audiencia principal:** evaluación académica del curso, desde la perspectiva de una persona responsable de gestión de servicios públicos.
+**Audiencia principal:** evaluación académica con perspectiva de gestión pública.
 
-- Situación: posibles dificultades de reporte y seguimiento, según mi planteamiento inicial.
-- Intervención: entrada común con datos estructurados y orientación humana.
-- Transformación esperada: reportes trazables y coordinación institucional, sin garantizar reparación.
-- Valor: visibilidad del canal, información útil y estado consultable.
-- Evidencia: propuesta y demostración ficticia; sin resultados empíricos.
-- Incertidumbres: magnitud, competencias, privacidad, accesibilidad, costos y acuerdos.
-- Acción: validar canales y ejecutar pruebas antes de decidir un piloto.
+Planteo una situación de posibles dificultades de reporte, seguimiento y participación. Propongo una entrada común para incidencias, denuncias y propuestas, con revisión humana de competencia, prioridad y privacidad. Busco facilitar la coordinación y, a futuro, prevenir problemas mediante información agregada.
 
-La presentación incluye un esquema del proceso, criterios propuestos, escenarios y acceso al prototipo. No promete ahorros ni tiempos de atención.
+- Reportar: catálogo, ubicación estructurada y código.
+- Gestionar: reglas de prioridad, seguimiento, mapa y coincidencias.
+- Prevenir: reputación y análisis predictivo futuros, condicionados a evidencia y gobernanza.
 
-[Presentación](presentacion.html).
+La demostración es ficticia; las hipótesis, riesgos y resultados siguen pendientes de evaluación. El llamado a la acción es validar canales y probar la propuesta antes de considerar un piloto. No prometo atención ni reparación.
+
+[Presentación](presentacion.html) · [Hoja de ruta](../05-seguimiento/hoja-de-ruta.md).

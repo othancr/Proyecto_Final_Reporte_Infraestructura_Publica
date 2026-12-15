@@ -1,6 +1,6 @@
 # AGENTS.md — Colaboración con IA
 
-**InfraReporte**, proyecto académico individual SINT-756. La meta es facilitar reportes trazables, no construir tecnología por sí misma. No es una plataforma oficial. El repositorio es público.
+**InfraReporte**, proyecto académico individual SINT-756. La meta es facilitar participación y solicitudes trazables, con visión de gestión preventiva, no construir tecnología por sí misma. No es una plataforma oficial. El repositorio es público.
 
 ## Antes de actuar
 
@@ -15,7 +15,7 @@ Leer [README](README.md), [intención](01-intencion/transformacion.md), [hipóte
 5. Definir población, método, criterios y límites antes de experimentar; no ajustar umbrales después de observar datos.
 6. No introducir información personal, fotografías reales, ubicaciones personales, credenciales ni datos institucionales sin autorización. Nunca usar el prototipo para reportes reales.
 7. Verificar competencias y canales con fuentes oficiales vigentes antes de afirmar enrutamiento. No asignar responsabilidades institucionales sin acuerdos.
-8. Considerar accesibilidad, alternativa no digital, privacidad y protección. No prometer atención ni tiempos de reparación.
+8. Considerar accesibilidad, alternativa no digital, privacidad y protección. No prometer atención ni tiempos de reparación. Excluir denuncias, seguridad y bienestar animal del mapa y conteos colectivos; no recibir peligros inmediatos. La prioridad por reglas es orientativa, y reputación y predicción son futuras.
 9. Documentar razonamiento, incertidumbres, correcciones y decisiones en el CHANGELOG y los archivos correspondientes; distinguir propuesta de aprobación.
 10. Obtener autorización humana antes de modificar el repositorio o decidir cambios estratégicos, implementación, presupuesto, uso de datos y automatizaciones. Respetar el alcance aprobado.
 11. Verificar enlaces y estructura con el script de consistencia. El workflow no certifica exactitud empírica ni seguridad de producción.

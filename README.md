@@ -1,20 +1,30 @@
-# InfraReporte — Sistema digital para reportar daños en infraestructura pública
+# InfraReporte 2.0 — Participación ciudadana y gestión de servicios públicos
 
 **Soy Jonathan Alvarado y desarrollo este proyecto de manera individual.**  
 **Curso:** SINT-756 Innovación y Gestión de Proyectos · Universidad CENFOTEC  
-**Contexto:** Costa Rica · **Estado:** propuesta académica y prototipo demostrativo
+**Contexto:** Costa Rica · **Estado:** propuesta académica y prototipo demostrativo 2.0
 
 > **No es un servicio oficial.** No recibe reportes reales, no consulta GPS ni envía información a instituciones. No usar para emergencias ni introducir datos personales.
 
 ## ¿Qué quiero transformar?
 
-En mi proyecto planteo que, ante un bache, daño en un edificio público, luminaria averiada o fuga de agua, puede resultar difícil identificar el canal de reporte y consultar el estado. La magnitud y las causas deben validarse: no afirmo que no existan canales oficiales.
+En mi proyecto planteo que puede resultar difícil identificar el canal para reportar incidencias, presentar denuncias no urgentes, solicitar mejoras y consultar su estado. La magnitud y las causas deben validarse: no afirmo que no existan canales oficiales.
 
-Propongo una entrada digital común con categoría, ubicación y descripción, orientación inicial, código y seguimiento. El objetivo es pasar de reportes dispersos a una gestión orientada y trazable, sin sustituir competencias institucionales. El prototipo utiliza una ubicación ficticia y estados simulados.
+Propongo una plataforma digital unificada con diez categorías, 49 subcategorías y tres tipos de solicitud: incidencias, denuncias y propuestas ciudadanas. Mi objetivo es fortalecer la participación, la transparencia y una gestión progresivamente preventiva, sin sustituir competencias institucionales.
+
+## Alcance 2.0
+
+| Nivel | Demostración | Futuro condicionado |
+|---|---|---|
+| Reportar | Catálogo, ubicación ficticia y código | GPS con permiso y foto opcional |
+| Gestionar | Prioridad por reglas, mapa, coincidencias y estados simulados | Integración, responsables y estados en tiempo real |
+| Prevenir | Estadísticas ficticias de sesión | Reputación responsable, análisis predictivo y planificación preventiva |
+
+La prioridad es orientativa; el mapa y estadísticas colectivas excluyen solicitudes sensibles. No se registran peligros inmediatos. Consultar [catálogo](01-intencion/catalogo-reportes.md), [reglas de prioridad](02-sistema/priorizacion.md) y [hoja de ruta](05-seguimiento/hoja-de-ruta.md).
 
 ## Demostración
 
-- [Prototipo interactivo](07-visualizaciones/prototipo.html): cargar un ejemplo, generar un código, consultar y simular estados.
+- [Prototipo interactivo](07-visualizaciones/prototipo.html): cargar un ejemplo, elegir subcategoría, revisar prioridad y coincidencias, generar código, consultar, simular estados y explorar mapa y estadísticas.
 - [Presentación del proyecto](08-comunicacion/presentacion.html): ocho diapositivas navegables.
 - [Tablero de seguimiento](07-visualizaciones/dashboard.html): alcance documental e indicadores pendientes.
 
@@ -34,11 +44,11 @@ Propongo una entrada digital común con categoría, ubicación y descripción, o
 
 | Sección | Documentos principales |
 |---|---|
-| 01 Intención | [Problema](01-intencion/problema.md) · [Transformación](01-intencion/transformacion.md) · [Valor](01-intencion/propuesta-valor.md) · [Hipótesis](01-intencion/hipotesis.md) |
-| 02 Sistema | [Actores](02-sistema/actores.md) · [Procesos](02-sistema/procesos.md) · [Dependencias](02-sistema/dependencias.md) · [Restricciones](02-sistema/restricciones.md) |
+| 01 Intención | [Problema](01-intencion/problema.md) · [Transformación](01-intencion/transformacion.md) · [Valor](01-intencion/propuesta-valor.md) · [Hipótesis](01-intencion/hipotesis.md) · [Catálogo](01-intencion/catalogo-reportes.md) |
+| 02 Sistema | [Actores](02-sistema/actores.md) · [Procesos](02-sistema/procesos.md) · [Dependencias](02-sistema/dependencias.md) · [Restricciones](02-sistema/restricciones.md) · [Priorización](02-sistema/priorizacion.md) |
 | 03 Experimentos | [Portafolio](03-experimentos/README.md) |
 | 04 Evidencias | [Observaciones y fuentes](04-evidencias/observaciones.md) · [Entrevistas](04-evidencias/entrevistas.md) · [Resultados](04-evidencias/resultados.md) |
-| 05 Seguimiento | [Indicadores](05-seguimiento/indicadores.md) · [Backlog](05-seguimiento/backlog.md) · [Aprendizaje](05-seguimiento/aprendizaje.md) · [Estado](05-seguimiento/estado-proyecto.md) |
+| 05 Seguimiento | [Indicadores](05-seguimiento/indicadores.md) · [Backlog](05-seguimiento/backlog.md) · [Aprendizaje](05-seguimiento/aprendizaje.md) · [Estado](05-seguimiento/estado-proyecto.md) · [Hoja de ruta](05-seguimiento/hoja-de-ruta.md) |
 | 06 Decisiones | [Decisiones](06-decisiones/registro-decisiones.md) · [Riesgos](06-decisiones/riesgos.md) · [Incertidumbres](06-decisiones/incertidumbres.md) · [Escenarios](06-decisiones/escenarios.md) |
 | 07 Visualizaciones | [Actual](07-visualizaciones/flujo-actual.md) · [Propuesto](07-visualizaciones/flujo-propuesto.md) · [Actores](07-visualizaciones/mapa-actores.md) · [Sistema](07-visualizaciones/mapa-sistema.md) · [Evolución](07-visualizaciones/evolucion-proyecto.md) |
 | 08 Comunicación | [Resumen](08-comunicacion/resumen-ejecutivo.md) · [Narrativa](08-comunicacion/narrativa-transformacion.md) · [Presentación](08-comunicacion/presentacion.html) · [Revisión crítica](08-comunicacion/retroalimentacion.md) |

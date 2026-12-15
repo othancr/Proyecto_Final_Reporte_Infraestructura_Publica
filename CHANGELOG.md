@@ -24,6 +24,18 @@ Ver [revisión crítica](08-comunicacion/retroalimentacion.md). Retroalimentaci�
 
 Solicité redactar mis propuestas y reflexiones en primera persona del singular, de acuerdo con la modalidad individual del proyecto. Esta corrección de redacción no modifica las hipótesis, los experimentos, el alcance funcional ni el estado de la evidencia.
 
+## 2026-12-14 — InfraReporte 2.0: participación y gestión preventiva
+
+Propuse ampliar el catálogo de cuatro a diez categorías, con 49 subcategorías, y acepté diferenciar incidencias, denuncias y propuestas ciudadanas. Con apoyo de IA incorporé una visión de reportar, gestionar y prevenir, sin prometer implementación.
+
+- Actualicé intención, valor, actores y procesos; añadí catálogo, reglas de prioridad y hoja de ruta.
+- La demo muestra clasificación, cuadrícula ficticia, prioridad por reglas, coincidencias, estados y estadísticas. Los datos precargados son cuatro casos inventados; no representan incidencias reales.
+- Incorporé exclusión de solicitudes sensibles del mapa y conteos colectivos, advertencia de urgencia, y separación entre prioridad de reparación y evaluación de propuestas.
+- Amplié el diseño de EXP-003 a dos casos por categoría (20 en total), manteniendo el criterio de 90%. No se ejecutó ningún experimento y no se modificaron umbrales tras resultados.
+- Actualicé diagramas, presentación y navegación. GPS real, foto, reputación, seguimiento institucional en tiempo real y predicción quedan condicionados a datos, permisos, acuerdos y pruebas.
+
+La revisión crítica cuestionó la exposición de casos sensibles, los sesgos de priorización, el significado del volumen de reportes y la capacidad de determinar competencia. Se documentan las respuestas en [retroalimentación](08-comunicacion/retroalimentacion.md). Mi comprobación humana de esta versión está pendiente. No hay retroalimentación externa registrada.
+
 ## Próxima versión
 
 Validar problema, fuentes oficiales y acuerdos; probar con participantes voluntarios; documentar resultados y decidir si corresponde avanzar. El proyecto final es una propuesta evaluable, no una implementación.

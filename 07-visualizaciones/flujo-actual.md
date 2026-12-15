@@ -4,7 +4,7 @@
 
 ```mermaid
 flowchart LR
- A["Daño identificado"] --> B["Buscar canal"]
+ A["Situación o mejora identificada"] --> B["Buscar canal"]
  B --> C{"¿Canal identificado?"}
  C -->|Sí| D["Completar reporte"]
  C -->|No| E["Reintentar o desistir"]
