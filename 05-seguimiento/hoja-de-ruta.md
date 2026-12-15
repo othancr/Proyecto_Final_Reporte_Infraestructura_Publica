@@ -1,6 +1,6 @@
 # Hoja de ruta — Reportar, gestionar, prevenir
 
-Propongo una evolución incremental sin fechas comprometidas ni presupuesto aprobado.
+Propongo una evolución incremental sin fechas comprometidas ni presupuesto aprobado. El alcance académico de InfraReporte 2.0 y mi revisión humana están completos; las capacidades de desarrollo futuro descritas aquí no son actividades abiertas de la entrega final.
 
 | Nivel | Alcance demostrativo 2.0 | Desarrollo futuro y condición |
 |---|---|---|
