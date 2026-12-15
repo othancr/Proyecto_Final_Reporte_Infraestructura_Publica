@@ -1,6 +1,6 @@
 # Registro de cambios — InfraReporte
 
-**Soy Jonathan Alvarado.** · SINT-756 · Universidad CENFOTEC
+**Por Jonathan Alvarado.** · Proyecto Final · Universidad CENFOTEC
 
 ## 2026-12-14 — Desarrollo del proyecto final
 
