@@ -24,7 +24,7 @@ Las revisiones críticas fueron asistidas por IA; no sustituyen retroalimentaci�
 
 ## Revisión adicional 2.1 — 14 de diciembre de 2026
 
-Compartí con ChatGPT una revisión de otra IA y autoricé una iteración acotada. La revisión cuestionó la afirmación categórica del problema, la cadena entre interfaz y transformación, las muestras, el alcance ampliado sin evidencia, la duplicidad y el filtro de sensibilidad. Los grupos A, B y C responden a estos hallazgos; no se incorporan nuevas hipótesis ni se ejecutan experimentos. El contraste entre IAs no equivale a una validación independiente. La revisión humana previa corresponde a 2.0, no a 2.1.
+Compartí con ChatGPT una revisión de otra IA y autoricé una iteración acotada. La revisión cuestionó la afirmación categórica del problema, la cadena entre interfaz y transformación, las muestras, el alcance ampliado sin evidencia, la duplicidad y el filtro de sensibilidad. Los grupos A, B y C responden a estos hallazgos; no se incorporan nuevas hipótesis ni se ejecutan experimentos. El contraste entre IAs no equivale a una validación independiente. La revisión humana inicial correspondió a 2.0; la confirmación posterior de 2.1 consta al final de este registro.
 
 | Hallazgo | Respuesta 2.1 |
 |---|---|
@@ -45,3 +45,7 @@ Revisé la totalidad del repositorio de InfraReporte 2.0 y confirmé que no teng
 **Correcciones solicitadas en esta revisión:** ninguna. No se han registrado comentarios externos de docentes, ciudadanía o instituciones. Esta confirmación es una revisión de los entregables; no equivale a una prueba empírica con participantes ni a una certificación independiente de cada funcionalidad.
 
 Al cerrar la versión 2.0 no quedaban ajustes de comunicación solicitados. La revisión posterior 2.1 constituye una nueva iteración. La validación de criterios, pruebas con usuarios, acuerdos institucionales y funciones avanzadas corresponde a la evolución futura. Registrar futuros cambios en [CHANGELOG](../CHANGELOG.md).
+
+## Confirmación de revisión humana de 2.1 — 14 de diciembre de 2026
+
+Confirmé que completé mi revisión de InfraReporte 2.1. Esta confirmación se limita a la revisión de los entregables de esta versión; no atribuye pruebas específicas en navegador, resultados empíricos ni validación institucional que no hayan sido comunicados. El registro histórico de 2.0 se conserva. No se han comunicado nuevas solicitudes de corrección en esta confirmación. La verificación técnica automatizada se registra por separado en [CHANGELOG](../CHANGELOG.md).
