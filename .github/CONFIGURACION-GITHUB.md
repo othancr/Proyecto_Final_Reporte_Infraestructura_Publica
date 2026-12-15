@@ -8,6 +8,6 @@ Repositorio público del proyecto académico InfraReporte. No es un canal oficia
 
 ## Colaboración
 
-Usar las plantillas de Issues y PR solo para trabajo académico. No publicar daños reales, direcciones, imágenes ni datos personales en Issues. No se han creado Issues o hitos ficticios ni desplegado un sitio público. El autor conserva la autorización de cambios.
+Usar las plantillas de Issues y PR solo para trabajo académico. No publicar daños reales, direcciones, imágenes ni datos personales en Issues. No se han creado Issues o hitos ficticios ni desplegado un sitio público. Conservo la autorización de cambios en mi repositorio.
 
 Para entregar, comprobar visibilidad pública, enlaces, abrir los HTML localmente y revisar su contenido. Entregar únicamente el enlace al repositorio.

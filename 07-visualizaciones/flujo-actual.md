@@ -1,6 +1,6 @@
 # Flujo actual
 
-**Modelo hipotético**, basado en el planteamiento del autor. No representa una observación de campo.
+**Modelo hipotético**, basado en mi planteamiento inicial. No representa una observación de campo.
 
 ```mermaid
 flowchart LR

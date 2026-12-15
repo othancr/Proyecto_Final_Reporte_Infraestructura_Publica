@@ -2,7 +2,7 @@
 
 **Audiencia principal:** evaluación académica del curso, desde la perspectiva de una persona responsable de gestión de servicios públicos.
 
-- Situación: posibles dificultades de reporte y seguimiento, según planteamiento del autor.
+- Situación: posibles dificultades de reporte y seguimiento, según mi planteamiento inicial.
 - Intervención: entrada común con datos estructurados y orientación humana.
 - Transformación esperada: reportes trazables y coordinación institucional, sin garantizar reparación.
 - Valor: visibilidad del canal, información útil y estado consultable.

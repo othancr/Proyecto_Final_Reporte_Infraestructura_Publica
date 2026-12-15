@@ -2,11 +2,11 @@
 
 ## OBS-01
 
-**Naturaleza:** planteamiento del autor, 14 de diciembre de 2026. El ciudadano puede no saber dónde reportar baches, daños de edificios públicos, luminarias o fugas de agua. Propone formulario único con geolocalización y seguimiento. Es la premisa del proyecto, no un resultado de encuesta ni un diagnóstico confirmado de Costa Rica.
+**Naturaleza:** mi planteamiento inicial, 14 de diciembre de 2026. Identifico como posible problema que el ciudadano no sepa dónde reportar baches, daños de edificios públicos, luminarias o fugas de agua. Propongo un formulario único con geolocalización y seguimiento. Es la premisa del proyecto, no un resultado de encuesta ni un diagnóstico confirmado de Costa Rica.
 
 ## Fuente metodológica
 
-Instrucciones del proyecto final SINT-756, Universidad CENFOTEC (documento facilitado por el autor): estructura de ocho carpetas, hipótesis y evidencia, seguimiento, IA y comunicación. [CitaÁgil](https://github.com/Universidad-Cenfotec/cita-agil-innovacion) es referencia de arquitectura, no evidencia propia.
+Instrucciones del proyecto final SINT-756, Universidad CENFOTEC (documento de instrucciones que compartí): estructura de ocho carpetas, hipótesis y evidencia, seguimiento, IA y comunicación. [CitaÁgil](https://github.com/Universidad-Cenfotec/cita-agil-innovacion) es referencia de arquitectura, no evidencia propia.
 
 ## Verificación pendiente
 

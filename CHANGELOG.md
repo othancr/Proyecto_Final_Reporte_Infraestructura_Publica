@@ -1,6 +1,6 @@
 # Registro de cambios — InfraReporte
 
-**Autor:** Jonathan Alvarado · SINT-756 · Universidad CENFOTEC
+**Soy Jonathan Alvarado.** · SINT-756 · Universidad CENFOTEC
 
 ## 2026-12-14 — Desarrollo del proyecto final
 
@@ -14,11 +14,15 @@ La arquitectura proviene de CitaÁgil; el contenido original pertenece a un ejem
 
 ## Uso crítico de IA
 
-ChatGPT apoyó la formulación, el diseño de experimentos, el análisis de riesgos, los diagramas, el prototipo y la comunicación. El autor definió el problema, la innovación, el repositorio público y aceptó el plan simplificado.
+Utilicé ChatGPT como apoyo para la formulación, el diseño de experimentos, el análisis de riesgos, los diagramas, el prototipo y la comunicación. Definí el problema, la innovación, la visibilidad pública del repositorio y acepté el plan simplificado.
 
 Hallazgos de diseño: una categoría no determina competencia; un código no prueba atención; los beneficios requieren una referencia válida; la ubicación y el acceso digital introducen riesgos. Se aplicaron correcciones: orientación temática con revisión humana, estados explícitamente simulados, criterios experimentales previos y ubicación ficticia.
 
-Ver [revisión crítica](08-comunicacion/retroalimentacion.md). Retroalimentación de docentes, usuarios y entidades: no registrada para este nuevo proyecto. Revisión humana final de entregables pendiente de confirmación por el autor.
+Ver [revisión crítica](08-comunicacion/retroalimentacion.md). Retroalimentación de docentes, usuarios y entidades: no registrada para este nuevo proyecto. Mi revisión humana final de los entregables está pendiente de confirmación.
+
+## 2026-12-14 — Voz narrativa individual
+
+Solicité redactar mis propuestas y reflexiones en primera persona del singular, de acuerdo con la modalidad individual del proyecto. Esta corrección de redacción no modifica las hipótesis, los experimentos, el alcance funcional ni el estado de la evidencia.
 
 ## Próxima versión
 

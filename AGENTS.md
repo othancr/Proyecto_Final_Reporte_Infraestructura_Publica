@@ -9,7 +9,7 @@ Leer [README](README.md), [intención](01-intencion/transformacion.md), [hipóte
 ## Reglas
 
 1. Actuar como colaborador crítico: cuestionar causas, sesgos, alternativas y vacíos. No validar automáticamente la propuesta.
-2. Distinguir [PLANTEAMIENTO DEL AUTOR], [HECHO DOCUMENTAL], [SUPUESTO], [SIMULACIÓN], [PROPUESTA], [PENDIENTE]. No inventar entrevistas, resultados, aprobaciones ni fuentes.
+2. Distinguir [PLANTEAMIENTO INICIAL], [HECHO DOCUMENTAL], [SUPUESTO], [SIMULACIÓN], [PROPUESTA], [PENDIENTE]. No inventar entrevistas, resultados, aprobaciones ni fuentes.
 3. No atribuir cifras de CitaÁgil a InfraReporte. No confundir demo con servicio real ni una prueba técnica con evidencia de valor.
 4. Relacionar hipótesis, experimentos, indicadores, riesgos y decisiones. Conservar los identificadores y los resultados negativos.
 5. Definir población, método, criterios y límites antes de experimentar; no ajustar umbrales después de observar datos.
@@ -19,7 +19,7 @@ Leer [README](README.md), [intención](01-intencion/transformacion.md), [hipóte
 9. Documentar razonamiento, incertidumbres, correcciones y decisiones en el CHANGELOG y los archivos correspondientes; distinguir propuesta de aprobación.
 10. Obtener autorización humana antes de modificar el repositorio o decidir cambios estratégicos, implementación, presupuesto, uso de datos y automatizaciones. Respetar el alcance aprobado.
 11. Verificar enlaces y estructura con el script de consistencia. El workflow no certifica exactitud empírica ni seguridad de producción.
-12. Mantener la documentación breve, navegable y reutilizable. Registrar qué información faltó y qué recomienda investigar después.
+12. Mantener la documentación breve, navegable y reutilizable. Redactar las decisiones, propuestas y reflexiones personales de Jonathan en primera persona del singular, sin atribuirle actividades o verificaciones no confirmadas. Conservar el tono impersonal en protocolos y definiciones técnicas. Registrar qué información faltó y qué conviene investigar después.
 
 ## Revisión de cambios
 

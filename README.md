@@ -1,16 +1,16 @@
 # InfraReporte — Sistema digital para reportar daños en infraestructura pública
 
-**Autor:** Jonathan Alvarado · Modalidad individual  
+**Soy Jonathan Alvarado y desarrollo este proyecto de manera individual.**  
 **Curso:** SINT-756 Innovación y Gestión de Proyectos · Universidad CENFOTEC  
 **Contexto:** Costa Rica · **Estado:** propuesta académica y prototipo demostrativo
 
 > **No es un servicio oficial.** No recibe reportes reales, no consulta GPS ni envía información a instituciones. No usar para emergencias ni introducir datos personales.
 
-## ¿Qué queremos transformar?
+## ¿Qué quiero transformar?
 
-El autor plantea que, ante un bache, daño en un edificio público, luminaria averiada o fuga de agua, puede resultar difícil identificar el canal de reporte y consultar el estado. La magnitud y las causas deben validarse: no afirmamos que no existan canales oficiales.
+En mi proyecto planteo que, ante un bache, daño en un edificio público, luminaria averiada o fuga de agua, puede resultar difícil identificar el canal de reporte y consultar el estado. La magnitud y las causas deben validarse: no afirmo que no existan canales oficiales.
 
-Proponemos una entrada digital común con categoría, ubicación y descripción, orientación inicial, código y seguimiento. El objetivo es pasar de reportes dispersos a una gestión orientada y trazable, sin sustituir competencias institucionales. El prototipo utiliza una ubicación ficticia y estados simulados.
+Propongo una entrada digital común con categoría, ubicación y descripción, orientación inicial, código y seguimiento. El objetivo es pasar de reportes dispersos a una gestión orientada y trazable, sin sustituir competencias institucionales. El prototipo utiliza una ubicación ficticia y estados simulados.
 
 ## Demostración
 

@@ -1,6 +1,6 @@
 # Registro de decisiones
 
-Fecha de diseño: 14 de diciembre de 2026. Decisiones académicas del plan aceptado por el autor; no decisiones de instituciones.
+Fecha de diseño: 14 de diciembre de 2026. Decisiones académicas del plan que acepté para mi proyecto; no decisiones de instituciones.
 
 | ID | Decisión | Justificación y alternativa | Revisión |
 |---|---|---|---|

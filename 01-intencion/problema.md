@@ -2,7 +2,7 @@
 
 **Contexto:** Costa Rica; proyecto académico individual.
 
-[PLANTEAMIENTO DEL AUTOR] Ante baches, daños en edificios públicos, luminarias averiadas o fugas de agua, los ciudadanos pueden desconocer dónde reportar y cómo consultar el estado del caso. No se ha medido su frecuencia ni se afirma que no existan canales institucionales.
+[PLANTEAMIENTO INICIAL] Planteo que, ante baches, daños en edificios públicos, luminarias averiadas o fugas de agua, los ciudadanos pueden desconocer dónde reportar y cómo consultar el estado del caso. No se ha medido su frecuencia ni se afirma que no existan canales institucionales.
 
 ## Patrón por investigar
 
