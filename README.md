@@ -1,6 +1,6 @@
 # InfraReporte 2.0 — Participación ciudadana y gestión de servicios públicos
 
-**Soy Jonathan Alvarado y desarrollo este proyecto de manera individual.**  
+**Realizado por Jonathan Alvarado y desarrollo este proyecto de manera individual.**  
 **Curso:** Innovación y Gestión de Proyectos · Universidad CENFOTEC  
 **Contexto:** Costa Rica · **Estado:** propuesta académica y prototipo demostrativo 2.0
 
