@@ -16,3 +16,5 @@ jobs:
         run: python3 scripts/verificar_consistencia.py --self-test
       - name: Estructura, enlaces, identificadores y sintaxis HTML-JS
         run: python3 scripts/verificar_consistencia.py
+      - name: Regresión de visibilidad del prototipo
+        run: node scripts/pruebas_visibilidad.cjs

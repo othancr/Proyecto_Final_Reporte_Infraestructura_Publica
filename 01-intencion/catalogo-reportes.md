@@ -1,4 +1,4 @@
-# Catálogo de reportes — InfraReporte 2.0
+# Catálogo de reportes — InfraReporte 2.1
 
 Propongo diez categorías de participación ciudadana. El catálogo es una clasificación temática de diseño, no una lista de competencias oficiales ni una evaluación de frecuencia. La competencia debe confirmarse según territorio, titularidad y servicio.
 
@@ -25,6 +25,6 @@ El tipo se sugiere por subcategoría y se puede corregir en el formulario. Una s
 
 ## Protección
 
-Bienestar animal, seguridad ciudadana y denuncias se tratan como sensibles: no se muestran en el mapa colectivo ni se publican acusaciones, personas o ubicaciones identificables. Las emergencias o peligros inmediatos deben comunicarse por canales oficiales adecuados; InfraReporte no es un servicio de emergencia.
+Bienestar animal, seguridad ciudadana, denuncias y subcategorías reservadas (p. ej., basureros clandestinos, contaminación, grafitis vandálicos y problemas de seguridad en estaciones) se excluyen independientemente del tipo elegido. Solo pares expresamente autorizados aparecen en mapa y conteos; ante duda o valor desconocido, excluir. No se analiza texto libre. No publicar acusaciones, personas ni ubicaciones identificables. Ver [restricciones](../02-sistema/restricciones.md). Las emergencias o peligros inmediatos deben comunicarse por canales oficiales adecuados; InfraReporte no es un servicio de emergencia.
 
 El [prototipo](../07-visualizaciones/prototipo.html) incluye las diez categorías, ubicaciones ficticias y reglas de demostración. No usa GPS real ni fotos.

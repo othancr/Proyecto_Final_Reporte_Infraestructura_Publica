@@ -46,7 +46,7 @@ La revisión de cumplimiento frente a las instrucciones del Proyecto Final SINT-
 - Integración de los cuatro temas del curso: diseño innovador, visualización, seguimiento y evaluación ágil, y comunicación efectiva.
 - Tres hipótesis contrastables, tres experimentos diseñados, indicadores, decisiones, incertidumbres y riesgos; hipótesis, supuestos y simulaciones diferenciados; sin evidencia empírica aún.
 - Prototipo, tablero, presentación de ocho diapositivas, cinco diagramas y documentación del uso crítico de IA.
-- Revisión humana confirmada sin solicitudes de corrección; no se ha registrado retroalimentación externa para este proyecto.
+- Revisión humana de 2.0: ver [registro único](08-comunicacion/retroalimentacion.md); sin retroalimentación externa registrada.
 
 La ejecución histórica de referencia (no la del HEAD actual) del verificador sobre el commit 9ca83da finalizó exitosamente: 44 documentos Markdown, 3 HTML, 128 enlaces relativos, 82 identificadores, 5 bloques Mermaid, 2 scripts JavaScript comprobados y cero errores. [Ejecución de referencia](https://github.com/othancr/Proyecto_Final_Reporte_Infraestructura_Publica/actions/runs/49444536240). La comprobación es documental y de sintaxis, no una evaluación empírica ni una certificación de seguridad o accesibilidad.
 
@@ -67,3 +67,11 @@ Contrasté el proyecto con otra IA y autoricé una revisión acotada. Precisé l
 ### Grupo B — Coherencia metodológica
 
 Conservé H-01 a H-03 y sus umbrales 30%, 80% y 90%, sin resultados ni hipótesis nuevas. Delimité usabilidad inicial y exactitud de orientación, precisé el comparador y la tolerancia de finalización, los roles de referencia y los límites estadísticos. Incorporé la alternativa de mantener cuatro categorías y los riesgos R-11 a R-13. Reservé EXP-004 únicamente como idea futura BL-13; el portafolio formal sigue teniendo tres experimentos no ejecutados. Distinguí la visión institucional y preventiva de lo que puede probar la interfaz.
+
+### Grupo C — Corrección técnica y documentación 2.1
+
+Adopté una lista explícita de 34 pares categoría/subcategoría autorizados para visualización colectiva ficticia; las denuncias, los casos no autorizados y los valores desconocidos quedan reservados aun si cambia el tipo. Incorporé pruebas de regresión del código real (combinaciones, valores límite, mapa, conteos y coincidencias con DOM mínimo) al workflow. No se analiza texto libre ni se acredita privacidad de producción. Actualicé README, presentación, tablero y visualizaciones sin ampliar funcionalidades. La revisión humana registrada sigue siendo la de 2.0.
+
+**Verificación:** la ejecución histórica de 2.0 permanece documentada arriba. Para 2.1 consultar la [última ejecución del workflow](https://github.com/othancr/Proyecto_Final_Reporte_Infraestructura_Publica/actions/workflows/verificar.yml?query=branch%3Amain) y verificar que corresponda al commit actual; el código y las pruebas se mantienen en esta versión. No se confunden pruebas técnicas con experimentos de innovación.
+
+**Metadato About:** el conector disponible no ofrece una acción para editar la descripción de GitHub. El ajuste manual queda identificado: «Proyecto académico (CENFOTEC): propuesta y prototipo demostrativo para facilitar reportes de infraestructura pública en Costa Rica. Problema por validar; no es un servicio oficial.» No se afirma que este metadato haya cambiado.

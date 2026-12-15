@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-**InfraReporte 2.0** — propuesta académica individual, Costa Rica.
+**InfraReporte 2.1** — propuesta académica individual, Costa Rica.
 
 **Cierre académico de 2.0: 14 de diciembre de 2026.** Cierro el entregable de diseño y documentación; el problema sigue sin validar y las incertidumbres críticas INC-02, INC-05, INC-06 e INC-07 permanecen abiertas. Ver [registro de revisión humana](../08-comunicacion/retroalimentacion.md).
 
@@ -32,6 +32,10 @@ Validar el problema y catálogo con fuentes oficiales; ratificar criterios y eje
 
 [Backlog](backlog.md) · [Indicadores](indicadores.md) · [Resultados](../04-evidencias/resultados.md).
 
-## Estado de la versión 2.0
+## Estado de la versión 2.0 (histórico)
 
 Catálogo ampliado a diez categorías; clasificación en tres tipos, prioridad por reglas, mapa ficticio, alerta de coincidencia y estadísticas de demostración. No se han ejecutado experimentos ni obtenido acuerdos. El diseño de EXP-003 ahora cubre diez categorías con la misma muestra y umbral previo. Los estados, ubicaciones y conteos de demo no son mediciones operativas. GPS real, fotografía, reputación, seguimiento institucional en tiempo real y predicción pertenecen al desarrollo futuro, fuera del alcance académico completado. [Hoja de ruta](hoja-de-ruta.md).
+
+## Revisión 2.1 — posterior al cierre académico
+
+Se autorizó y desarrolló la revisión adicional de redacción, metodología y tratamiento de sensibles, sin cambiar hipótesis, umbrales ni resultados. Ver [registro de revisión](../08-comunicacion/retroalimentacion.md) y [CHANGELOG](../CHANGELOG.md). La revisión humana registrada corresponde a 2.0; no se atribuye una nueva comprobación humana aún no confirmada. El problema y las incertidumbres críticas siguen abiertos. BL-13 y BL-04 son investigación futura; no se ejecutaron experimentos.
