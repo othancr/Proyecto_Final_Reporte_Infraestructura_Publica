@@ -1,6 +1,6 @@
 # AGENTS.md — Colaboración con IA
 
-**InfraReporte**, proyecto académico individual SINT-756. La meta es facilitar participación y solicitudes trazables, con visión de gestión preventiva, no construir tecnología por sí misma. No es una plataforma oficial. El repositorio es público.
+**InfraReporte**, proyecto académico individual. La meta es facilitar participación y solicitudes trazables, con visión de gestión preventiva, no construir tecnología por sí misma. No es una plataforma oficial. El repositorio es público.
 
 ## Antes de actuar
 
