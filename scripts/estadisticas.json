@@ -1,0 +1,116 @@
+{
+  "lb": {
+    "n": 400,
+    "ausencias": 88,
+    "tasa": 0.22,
+    "por_ebais": {
+      "Norte": [
+        28,
+        140
+      ],
+      "Centro": [
+        34,
+        140
+      ],
+      "Sur": [
+        26,
+        120
+      ]
+    }
+  },
+  "exp001": {
+    "control": [
+      110,
+      500,
+      0.22
+    ],
+    "intervencion": [
+      82,
+      500,
+      0.164
+    ],
+    "dif_pp": 5.6,
+    "red_rel": 0.2545454545454545,
+    "z": 2.248028105481847,
+    "p": 0.02457439781550771,
+    "subgrupos": {
+      "con_barrera": {
+        "control": [
+          45,
+          150
+        ],
+        "intervencion": [
+          43,
+          150
+        ],
+        "red_rel": 0.0444444444444444,
+        "p": 0.7997901103112568
+      },
+      "sin_barrera": {
+        "control": [
+          65,
+          350
+        ],
+        "intervencion": [
+          39,
+          350
+        ],
+        "red_rel": 0.4,
+        "p": 0.005727088707155508
+      }
+    }
+  },
+  "exp002": {
+    "contacto": {
+      "numero_invalido": 38,
+      "no_contesto": 122,
+      "respondio": 120
+    },
+    "causas": {
+      "transporte": 26,
+      "horario_laboral": 24,
+      "olvido": 32,
+      "comunicacion": 17,
+      "ya_no_necesitaba": 10,
+      "otro": 4,
+      "cuidado_familiar": 7
+    },
+    "olvido_ic95": [
+      0.1956834035411147,
+      0.35212605628498583
+    ],
+    "canales": {
+      "sms": 22,
+      "llamada": 31,
+      "correo": 9,
+      "whatsapp": 58
+    },
+    "canales_65": {
+      "llamada": 24,
+      "whatsapp": 2
+    },
+    "n_65": 26
+  },
+  "exp003": {
+    "n": 240,
+    "respuestas": {
+      "confirmo": 148,
+      "libero": 36,
+      "sin_respuesta": 56
+    },
+    "abs_confirmo": 8,
+    "abs_sin_resp": 15,
+    "liberados": 36,
+    "reasignados": 20,
+    "tasa_reasig": 0.5555555555555556,
+    "ic95_reasig": [
+      0.3958078731600341,
+      0.7045897012345685
+    ],
+    "reasig_atendidos": 17,
+    "ausencia_sin_aviso": 23,
+    "tasa_sin_aviso": 0.09583333333333334,
+    "cupos_perdidos": 42,
+    "tasa_perdidos": 0.175
+  }
+}

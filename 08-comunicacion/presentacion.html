@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentación CitaÁgil</title>
+<style>
+:root { color-scheme: light; --bg: #f4f1ea; --card: #ffffff; --ink: #1b1b1b; --ink-2: #5f5f5f; --accent: #257de0; --accent-2: #f47230; --line: #e3ded3; --warn-bg: #fff3cd; --warn-ink: #664d03; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg: #121212; --card: #1d1d1d; --ink: #efefef; --ink-2: #a3a3a3; --accent: #338ced; --accent-2: #e76624; --line: #333; --warn-bg: #3a2f0b; --warn-ink: #f5d77a; } }
+:root[data-theme="dark"] { color-scheme: dark; --bg: #121212; --card: #1d1d1d; --ink: #efefef; --ink-2: #a3a3a3; --accent: #338ced; --accent-2: #e76624; --line: #333; --warn-bg: #3a2f0b; --warn-ink: #f5d77a; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--ink); font: 18px/1.45 Georgia, "Times New Roman", serif; overflow: hidden; }
+.deck { height: 100%; position: relative; }
+.slide { position: absolute; inset: 0; padding: 6vh 7vw 12vh; display: none; flex-direction: column; justify-content: center; max-width: 1200px; margin: 0 auto; }
+.slide.on { display: flex; }
+.kicker { font: 600 13px/1 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+h1 { font-size: clamp(32px, 6vw, 64px); line-height: 1.05; margin: 0 0 18px; font-weight: 600; }
+h2 { font-size: clamp(26px, 4vw, 44px); line-height: 1.1; margin: 0 0 18px; font-weight: 600; }
+p, li { font-size: clamp(16px, 2vw, 22px); }
+.lead { color: var(--ink-2); max-width: 46ch; }
+.big { font: 700 clamp(44px, 9vw, 110px)/1 system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+.row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; margin-top: 10px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+.card .n { font: 700 clamp(30px, 4.5vw, 52px)/1.05 system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+.card .l { font: 14px/1.35 system-ui, sans-serif; color: var(--ink-2); margin-top: 6px; }
+.bar { height: 18px; border-radius: 4px; background: var(--accent); }
+.bars { font: 14px system-ui, sans-serif; display: grid; grid-template-columns: 130px 1fr 54px; gap: 8px 12px; align-items: center; max-width: 720px; }
+.bars .hl { background: var(--accent-2); }
+.quote { font-style: italic; border-left: 4px solid var(--accent); padding-left: 16px; color: var(--ink); }
+.warn { background: var(--warn-bg); color: var(--warn-ink); border-radius: 10px; padding: 10px 14px; font: 14px/1.4 system-ui, sans-serif; display: inline-block; }
+.flow { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font: 600 15px system-ui, sans-serif; }
+.flow span { background: var(--card); border: 1px solid var(--line); padding: 10px 14px; border-radius: 10px; }
+.flow i { font-style: normal; color: var(--ink-2); }
+ul { padding-left: 1.1em; } li { margin: 6px 0; }
+.foot { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px; display: flex; align-items: center; gap: 12px; font: 13px system-ui, sans-serif; color: var(--ink-2); }
+.foot button { font: inherit; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.prog { flex: 1; height: 3px; background: var(--line); border-radius: 2px; overflow: hidden; }
+.prog div { height: 100%; background: var(--accent); width: 0; transition: width .2s; }
+@media (max-width: 600px) { .slide { padding: 4vh 16px 80px; justify-content: flex-start; overflow-y: auto; } .bars { grid-template-columns: 96px 1fr 48px; } }
+@media print { body { overflow: visible; } .slide { display: flex !important; position: relative; page-break-after: always; min-height: 100vh; } .foot { display: none; } }
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+  <section class="slide">
+    <div class="kicker">SINT-756 · Innovación y Gestión de Proyectos</div>
+    <h1>CitaÁgil: de asignar citas a conversar con las personas</h1>
+    <p class="lead">Resultados de 8 semanas de un proyecto de innovación simulado sobre citas médicas en atención primaria.</p>
+    <p><span class="warn">Proyecto ficticio con datos simulados. No es una iniciativa de la CCSS.</span></p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">El problema</div>
+    <h2>Una de cada cinco citas no se usa</h2>
+    <div class="big">22,0 %</div>
+    <p class="lead">de ausencia en la línea base (88 de 400 citas, tres EBAIS ficticios). La ausencia se descubre cuando el cupo ya está perdido.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Semanas 1–5 · Primera hipótesis</div>
+    <h2>"Se les olvida." Enviamos recordatorios.</h2>
+    <div class="row">
+      <div class="card"><div class="n">−25,5 %</div><div class="l">reducción de la ausencia con SMS (22,0 % → 16,4 %). Meta: −30 %.</div></div>
+      <div class="card"><div class="n">−40,0 %</div><div class="l">en personas <b>sin</b> barreras de transporte u horario</div></div>
+      <div class="card"><div class="n">−4,4 %</div><div class="l">en personas <b>con</b> barreras: prácticamente sin efecto</div></div>
+    </div>
+    <p class="lead">H-01 parcialmente respaldada.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Semanas 3–6 · Escuchar</div>
+    <h2>El olvido no era la causa principal</h2>
+    <div class="bars">
+      <div>Olvido</div><div class="bar hl" style="width:53.4%"></div><div>26,7 %</div>
+      <div>Transporte</div><div class="bar" style="width:43.4%"></div><div>21,7 %</div>
+      <div>Horario laboral</div><div class="bar" style="width:40%"></div><div>20,0 %</div>
+      <div>Comunicación</div><div class="bar" style="width:28.4%"></div><div>14,2 %</div>
+      <div>Ya no necesitaba</div><div class="bar" style="width:16.6%"></div><div>8,3 %</div>
+      <div>Cuidado familiar</div><div class="bar" style="width:11.6%"></div><div>5,8 %</div>
+      <div>Otro</div><div class="bar" style="width:6.6%"></div><div>3,3 %</div>
+    </div>
+    <p class="lead">120 personas ausentes respondieron. H-02 (olvido &gt; 50 %) contradicha.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Una voz</div>
+    <p class="quote" style="font-size:clamp(22px,3.4vw,38px)">"El mensaje me llegó. Yo sabía de la cita. Pero si voy, pierdo el día."</p>
+    <p class="lead">Trabajador de construcción, 34 años (entrevista ficticia ENT-06).</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Semanas 6–8 · Pivote</div>
+    <h2>Convertimos el recordatorio en una pregunta</h2>
+    <div class="flow"><span>T − 72 h: "1 confirmo · 2 libero sin perder mi lugar"</span><i>→</i><span>Cupo liberado</span><i>→</i><span>Lista de espera</span><i>→</i><span>Cupo reasignado</span></div>
+    <div class="row" style="margin-top:24px">
+      <div class="card"><div class="n">76,7 %</div><div class="l">respondió la solicitud de confirmación (240 citas)</div></div>
+      <div class="card"><div class="n">15,0 %</div><div class="l">liberó su cupo con días de anticipación</div></div>
+      <div class="card"><div class="n">9,6 %</div><div class="l">de ausencias sin aviso (línea base: 22,0 %)</div></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Lo que todavía no sabemos</div>
+    <h2>Hacer visible la ausencia no basta</h2>
+    <div class="row">
+      <div class="card"><div class="n">20 / 36</div><div class="l">cupos liberados reasignados (55,6 %; IC 95 % 39,6–70,5 %). <b>No concluyente.</b></div></div>
+      <div class="card"><div class="n">17,5 %</div><div class="l">de cupos perdidos: apenas mejor que la línea base, no mejor que el SMS</div></div>
+      <div class="card"><div class="n">2,5 h</div><div class="l">semanales adicionales del personal, con tendencia creciente</div></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Aprendizajes</div>
+    <h2>Lo que cambió en nuestra forma de pensar</h2>
+    <ul>
+      <li>Formular el problema como solución ("se les olvida") sesgó el diseño inicial.</li>
+      <li>El promedio ocultaba a quienes no podían llegar aunque recordaran.</li>
+      <li>La primera línea (una libreta en ventanilla) vio el problema antes que los datos.</li>
+      <li>Transformar la información no es lo mismo que generar valor.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Decisión solicitada</div>
+    <h2>No escalar todavía: probar con control</h2>
+    <ul>
+      <li><b>EXP-004</b> (S9–S12): EBAIS Norte con confirmación + reasignación vs. EBAIS Centro solo con SMS.</li>
+      <li>Revisión de privacidad y seguridad con TI antes de cualquier escalamiento.</li>
+      <li>Conversación sobre franjas vespertinas: 20 % de ausencias por horario laboral.</li>
+    </ul>
+    <p><span class="warn">Requiere revisión y aprobación humana (DEC-009, DEC-010).</span></p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Para la discusión</div>
+    <h2>¿CitaÁgil es un proyecto de citas o de acceso?</h2>
+    <p class="lead">Si el 41,7 % de las ausencias se debe a transporte y horarios, ¿qué tendría que cambiar en la oferta de atención, y quién puede decidirlo?</p>
+    <p class="lead" style="font-size:16px">Repositorio: README · dashboard · registro de decisiones.</p>
+  </section>
+</div>
+
+<div class="foot">
+  <button id="prev" type="button" aria-label="Diapositiva anterior">←</button>
+  <span id="count">1 / 10</span>
+  <div class="prog"><div id="bar"></div></div>
+  <button id="tema" type="button">◐</button>
+  <button id="next" type="button" aria-label="Diapositiva siguiente">→</button>
+</div>
+<script>
+(function () {
+  const slides = [...document.querySelectorAll(".slide")];
+  let i = 0;
+  try { const h = parseInt(location.hash.slice(1), 10); if (h > 0 && h <= slides.length) i = h - 1; } catch (e) {}
+  function show() {
+    slides.forEach((s, k) => s.classList.toggle("on", k === i));
+    document.getElementById("count").textContent = `${i + 1} / ${slides.length}`;
+    document.getElementById("bar").style.width = ((i + 1) / slides.length) * 100 + "%";
+    history.replaceState(null, "", "#" + (i + 1));
+  }
+  const go = (d) => { i = Math.max(0, Math.min(slides.length - 1, i + d)); show(); };
+  document.getElementById("prev").onclick = () => go(-1);
+  document.getElementById("next").onclick = () => go(1);
+  addEventListener("keydown", (e) => { if (["ArrowRight", "PageDown", " "].includes(e.key)) { e.preventDefault(); go(1); } if (["ArrowLeft", "PageUp"].includes(e.key)) go(-1); });
+  let x0 = null; addEventListener("touchstart", (e) => x0 = e.touches[0].clientX); addEventListener("touchend", (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1); x0 = null; });
+  const root = document.documentElement;
+  document.getElementById("tema").onclick = () => { const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches; root.dataset.theme = dark ? "light" : "dark"; };
+  show();
+})();
+</script>
+</body>
+</html>

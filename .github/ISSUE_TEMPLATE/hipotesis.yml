@@ -1,0 +1,47 @@
+name: Nueva hipótesis
+description: Proponer una hipótesis verificable para el proyecto
+title: "[Hipótesis] "
+labels: ["tipo:hipotesis"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ⚠️ Proyecto ficticio con datos simulados. Revisa primero `01-intencion/hipotesis.md` para evitar duplicados.
+  - type: textarea
+    id: enunciado
+    attributes:
+      label: Enunciado
+      description: "Si [acción o condición], entonces [resultado observable] en [población], medido como [indicador]."
+    validations:
+      required: true
+  - type: textarea
+    id: origen
+    attributes:
+      label: Origen
+      description: ¿De qué observación, evidencia o supuesto surge? Cita IDs (OBS-, ENT-, EV-).
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de evaluación (definidos antes del experimento)
+      value: |
+        - Se respalda si:
+        - Se contradice si:
+        - Es no concluyente si:
+    validations:
+      required: true
+  - type: input
+    id: incertidumbre
+    attributes:
+      label: Incertidumbre que reduce
+      placeholder: INC-0X
+  - type: checkboxes
+    id: verificacion
+    attributes:
+      label: Verificación
+      options:
+        - label: Es falsable (existe un resultado que la contradiría).
+          required: true
+        - label: No presupone una solución tecnológica como fin.
+          required: true

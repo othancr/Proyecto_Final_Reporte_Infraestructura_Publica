@@ -1,0 +1,102 @@
+[
+ {
+  "name": "tipo:hipotesis",
+  "color": "1f6feb",
+  "description": "Hipótesis verificable (H-)"
+ },
+ {
+  "name": "tipo:experimento",
+  "color": "8250df",
+  "description": "Experimento propuesto o en curso (EXP-)"
+ },
+ {
+  "name": "tipo:evidencia",
+  "color": "0e8a16",
+  "description": "Nueva evidencia o análisis (EV-)"
+ },
+ {
+  "name": "tipo:riesgo",
+  "color": "d73a4a",
+  "description": "Riesgo (R-)"
+ },
+ {
+  "name": "tipo:incertidumbre",
+  "color": "fbca04",
+  "description": "Incertidumbre (INC-)"
+ },
+ {
+  "name": "tipo:actividad",
+  "color": "c5def5",
+  "description": "Actividad del backlog (BL-)"
+ },
+ {
+  "name": "tipo:pregunta",
+  "color": "bfd4f2",
+  "description": "Pregunta de investigación (P-)"
+ },
+ {
+  "name": "tipo:decision",
+  "color": "5319e7",
+  "description": "Decisión (DEC-)"
+ },
+ {
+  "name": "retroalimentacion",
+  "color": "fef2c0",
+  "description": "Retroalimentación recibida (RET-)"
+ },
+ {
+  "name": "requiere-revision-humana",
+  "color": "b60205",
+  "description": "Decisión estratégica: no la cierra un agente de IA"
+ },
+ {
+  "name": "dim:ejecucion",
+  "color": "ededed",
+  "description": "Dimensión de seguimiento: ejecución"
+ },
+ {
+  "name": "dim:aprendizaje",
+  "color": "d4c5f9",
+  "description": "Dimensión de seguimiento: aprendizaje"
+ },
+ {
+  "name": "dim:transformacion",
+  "color": "c2e0c6",
+  "description": "Dimensión de seguimiento: transformación"
+ },
+ {
+  "name": "dim:valor",
+  "color": "f9d0c4",
+  "description": "Dimensión de seguimiento: valor"
+ },
+ {
+  "name": "prioridad:alta",
+  "color": "e11d21",
+  "description": "Prioridad alta"
+ },
+ {
+  "name": "prioridad:media",
+  "color": "eb6420",
+  "description": "Prioridad media"
+ },
+ {
+  "name": "prioridad:baja",
+  "color": "c2c2c2",
+  "description": "Prioridad baja"
+ },
+ {
+  "name": "privacidad",
+  "color": "000000",
+  "description": "Datos personales y privacidad"
+ },
+ {
+  "name": "equidad",
+  "color": "0052cc",
+  "description": "Equidad e inclusión"
+ },
+ {
+  "name": "ejercicio-estudiantes",
+  "color": "7057ff",
+  "description": "Buen punto de partida para estudiantes"
+ }
+]

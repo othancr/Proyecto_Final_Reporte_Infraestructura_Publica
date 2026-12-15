@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Reglas para agentes de IA y colaboradores
+    url: https://github.com/Universidad-Cenfotec/cita-agil-innovacion/blob/main/AGENTS.md
+    about: Lee AGENTS.md antes de proponer cambios al proyecto.

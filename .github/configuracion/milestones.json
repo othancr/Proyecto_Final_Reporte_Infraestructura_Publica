@@ -1,0 +1,27 @@
+[
+ {
+  "title": "M0 · Comprender las causas de ausencia (S1–S6)",
+  "description": "Objetivo de aprendizaje cumplido: el olvido no es la causa principal (H-02 contradicha). Conservado como historial.",
+  "state": "closed"
+ },
+ {
+  "title": "M1 · Evidencia concluyente sobre reasignación (S9–S12)",
+  "description": "Reducir INC-01 e INC-03: EXP-004 con control concurrente. Resolver H-04, H-06, H-07, H-09.",
+  "state": "open"
+ },
+ {
+  "title": "M2 · Inclusión de personas 65+ y no respondientes",
+  "description": "Reducir INC-02 e INC-04: EXP-005 y EXP-007; R-07.",
+  "state": "open"
+ },
+ {
+  "title": "M3 · Condiciones institucionales para escalar",
+  "description": "Transformación del sistema: aval de TI, privacidad, reglas formales (R-01, R-03, R-10).",
+  "state": "open"
+ },
+ {
+  "title": "M4 · Barreras estructurales y oferta de atención",
+  "description": "Explorar cambios de oferta (DEC-010, INC-06, EXP-006). Pregunta: ¿proyecto de citas o de acceso?",
+  "state": "open"
+ }
+]

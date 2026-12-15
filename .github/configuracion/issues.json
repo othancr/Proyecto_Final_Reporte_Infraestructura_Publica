@@ -1,0 +1,239 @@
+[
+ {
+  "title": "H-04 · ¿Se reasigna ≥ 50 % de los cupos liberados?",
+  "body": "**Estado:** No concluyente (20/36 = 55,6 %; IC 95 % 39,6–70,5 %).\n\nCriterio: ≥ 50 % y límite inferior ≥ 40 %. Requiere EXP-004.\n\nVer `01-intencion/hipotesis.md#h-04` y `04-evidencias/resultados.md`.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:hipotesis",
+   "dim:aprendizaje",
+   "prioridad:alta"
+  ],
+  "milestone": "M1 · Evidencia concluyente sobre reasignación (S9–S12)"
+ },
+ {
+  "title": "H-05 · ¿La mayoría prefiere WhatsApp?",
+  "body": "**Estado:** En experimentación. 48,3 % declaró preferir WhatsApp, pero es una preferencia declarada y EXP-003 no registró el canal de respuesta (BL-014).\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:hipotesis",
+   "dim:aprendizaje",
+   "prioridad:media"
+  ],
+  "milestone": "M1 · Evidencia concluyente sobre reasignación (S9–S12)"
+ },
+ {
+  "title": "H-06 · ¿La reasignación reduce el tiempo de espera?",
+  "body": "**Estado:** Pendiente de evaluación. No existe línea base del tiempo de espera para obtener cita. Definir cómo medirlo en EXP-004.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:hipotesis",
+   "dim:valor",
+   "prioridad:media",
+   "ejercicio-estudiantes"
+  ],
+  "milestone": "M1 · Evidencia concluyente sobre reasignación (S9–S12)"
+ },
+ {
+  "title": "H-07 · ¿Carga del personal ≤ 3 h/semana por EBAIS?",
+  "body": "**Estado:** En experimentación. 2,0 · 2,0 · 2,5 h en S6–S8 con ~80 citas/semana. Tendencia creciente; el EBAIS Centro tiene el doble de volumen (ENT-01).\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:hipotesis",
+   "dim:valor",
+   "prioridad:alta"
+  ],
+  "milestone": "M1 · Evidencia concluyente sobre reasignación (S9–S12)"
+ },
+ {
+  "title": "H-08 · ¿La llamada aumenta la respuesta de personas de 65+?",
+  "body": "**Estado:** Pendiente. Indicio: 24 de 26 personas de 65+ prefieren la llamada (EV-006). Diseñar EXP-005.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:hipotesis",
+   "equidad",
+   "prioridad:alta"
+  ],
+  "milestone": "M2 · Inclusión de personas 65+ y no respondientes"
+ },
+ {
+  "title": "H-09 · ¿No responder la confirmación predice ausencia?",
+  "body": "**Estado:** Pendiente (patrón exploratorio post hoc: 26,8 % vs 5,4 %). No puede confirmarse con los mismos datos. Validar en EXP-004 o EXP-007.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:hipotesis",
+   "dim:aprendizaje",
+   "prioridad:media",
+   "ejercicio-estudiantes"
+  ],
+  "milestone": "M2 · Inclusión de personas 65+ y no respondientes"
+ },
+ {
+  "title": "EXP-004 · Confirmación + reasignación con control concurrente",
+  "body": "Propuesta (DEC-009): EBAIS Norte con confirmación + reasignación vs. EBAIS Centro solo SMS, S9–S12. Registrar canal de respuesta, tiempo de espera, rechazos de cupos y carga.\n\n**Requiere aprobación de la Dirección.** Riesgo: el proveedor de mensajería vence en S12 (DEP-03).\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:experimento",
+   "requiere-revision-humana",
+   "prioridad:alta"
+  ],
+  "milestone": "M1 · Evidencia concluyente sobre reasignación (S9–S12)"
+ },
+ {
+  "title": "EXP-005 · Llamada vs. SMS para personas de 65+",
+  "body": "Idea sin diseño. Usar `templates/experimento.md`. Considerar llamada humana, llamada automatizada (IVR) y apoyo de ATAP (ENT-03).\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:experimento",
+   "equidad",
+   "prioridad:alta",
+   "ejercicio-estudiantes"
+  ],
+  "milestone": "M2 · Inclusión de personas 65+ y no respondientes"
+ },
+ {
+  "title": "EXP-006 · Franja vespertina piloto",
+  "body": "Idea derivada de DEC-010. **No tiene hipótesis formal**: el primer paso es formularla. Implica decisiones laborales y presupuestarias.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:experimento",
+   "requiere-revision-humana",
+   "prioridad:media",
+   "ejercicio-estudiantes"
+  ],
+  "milestone": "M4 · Barreras estructurales y oferta de atención"
+ },
+ {
+  "title": "EXP-007 · Llamada 24 h antes a citas sin respuesta",
+  "body": "Idea para validar H-09 y reducir INC-04. ¿Cuál es el costo por ausencia evitada?\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:experimento",
+   "prioridad:media"
+  ],
+  "milestone": "M2 · Inclusión de personas 65+ y no respondientes"
+ },
+ {
+  "title": "R-03 · Doble registro y falta de aval de TI",
+  "body": "Nivel 16 (alto), **sin mitigar**. La lista de espera y las respuestas viven en una hoja de cálculo no integrada. 2 cupos reasignados no se registraron a tiempo en S7.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:riesgo",
+   "prioridad:alta"
+  ],
+  "milestone": "M3 · Condiciones institucionales para escalar"
+ },
+ {
+  "title": "R-05 · Sobrecarga del personal de REDES",
+  "body": "Nivel 16 (alto). Vinculado a H-07 e INC-01.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:riesgo",
+   "dim:valor",
+   "prioridad:alta"
+  ],
+  "milestone": "M1 · Evidencia concluyente sobre reasignación (S9–S12)"
+ },
+ {
+  "title": "R-07 · Exclusión digital de personas mayores o sin teléfono",
+  "body": "Nivel 16 (alto). 13,6 % de números inválidos; teléfonos compartidos (OBS-06).\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:riesgo",
+   "equidad",
+   "prioridad:alta"
+  ],
+  "milestone": "M2 · Inclusión de personas 65+ y no respondientes"
+ },
+ {
+  "title": "R-08 · La reasignación puede favorecer a quienes tienen flexibilidad",
+  "body": "Nivel 12. Detectado en ENT-10. No se registra quién rechaza un cupo ni por qué.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:riesgo",
+   "equidad",
+   "prioridad:media",
+   "ejercicio-estudiantes"
+  ],
+  "milestone": "M1 · Evidencia concluyente sobre reasignación (S9–S12)"
+ },
+ {
+  "title": "R-10 · Tratamiento de datos de contacto sin consentimiento específico",
+  "body": "Nivel 15 (alto), **sin mitigar**. Listas de espera en papel y hoja compartida. Requiere revisión de TI y consentimiento por canal.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:riesgo",
+   "privacidad",
+   "prioridad:alta"
+  ],
+  "milestone": "M3 · Condiciones institucionales para escalar"
+ },
+ {
+  "title": "BL-011 · Solicitar revisión de privacidad y seguridad a TI",
+  "body": "Pendiente desde S6. ACT-09 (TI regional) tiene poder de veto y no ha sido involucrado.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:actividad",
+   "privacidad",
+   "dim:transformacion",
+   "prioridad:alta"
+  ],
+  "milestone": "M3 · Condiciones institucionales para escalar"
+ },
+ {
+  "title": "BL-013 · Estimar el costo de un cupo perdido",
+  "body": "Responde P-04 e INC-07. Necesario para la conversación con la Dirección.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:actividad",
+   "dim:valor",
+   "prioridad:media",
+   "ejercicio-estudiantes"
+  ],
+  "milestone": "M3 · Condiciones institucionales para escalar"
+ },
+ {
+  "title": "BL-015 · Criterios de prioridad clínica para la lista de espera",
+  "body": "En curso con profesionales de medicina (RET-04). Mitiga R-08.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:actividad",
+   "equidad",
+   "prioridad:alta"
+  ],
+  "milestone": "M1 · Evidencia concluyente sobre reasignación (S9–S12)"
+ },
+ {
+  "title": "BL-016 · Registrar formalmente la decisión de OBS-07",
+  "body": "Se retiró la especialidad del mensaje sin registrar una decisión. Ejemplo de hueco en la memoria del proyecto.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:actividad",
+   "privacidad",
+   "prioridad:baja",
+   "ejercicio-estudiantes"
+  ],
+  "milestone": "M3 · Condiciones institucionales para escalar"
+ },
+ {
+  "title": "BL-018 · Involucrar a personas cuidadoras (ACT-03)",
+  "body": "Sugerido por ENT-11 y RET-08. Muchas personas adultas mayores dependen de terceros para gestionar sus citas.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:actividad",
+   "equidad",
+   "dim:transformacion",
+   "prioridad:media"
+  ],
+  "milestone": "M2 · Inclusión de personas 65+ y no respondientes"
+ },
+ {
+  "title": "DEC-009 · Revisión humana: ¿aprobar EXP-004?",
+  "body": "Decisión propuesta en S8. **Debe decidirla la Dirección del Área (ficticia)**, no un agente de IA. Ver `06-decisiones/registro-decisiones.md#dec-009`.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:decision",
+   "requiere-revision-humana",
+   "prioridad:alta"
+  ],
+  "milestone": "M1 · Evidencia concluyente sobre reasignación (S9–S12)"
+ },
+ {
+  "title": "DEC-010 · Revisión humana: ¿explorar franjas vespertinas?",
+  "body": "Decisión propuesta en S8, sin evidencia sobre la solución. Ver `06-decisiones/registro-decisiones.md#dec-010` y escenario ESC-C.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:decision",
+   "requiere-revision-humana",
+   "prioridad:media"
+  ],
+  "milestone": "M4 · Barreras estructurales y oferta de atención"
+ },
+ {
+  "title": "INC-04 · ¿Por qué el 23,3 % no responde la confirmación?",
+  "body": "Incertidumbre de nivel alto, nueva en S6. Posibles causas: no recibe, no entiende, no confía, número de otra persona. Preguntas P-13.\n\n> ⚠️ Proyecto ficticio con datos simulados (curso SINT-756). Lee AGENTS.md antes de trabajar en este Issue.",
+  "labels": [
+   "tipo:incertidumbre",
+   "tipo:pregunta",
+   "prioridad:alta"
+  ],
+  "milestone": "M2 · Inclusión de personas 65+ y no respondientes"
+ }
+]

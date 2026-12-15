@@ -1,0 +1,42 @@
+name: Riesgo
+description: Registrar un riesgo nuevo o un cambio en un riesgo existente
+title: "[Riesgo] "
+labels: ["tipo:riesgo"]
+body:
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Categoría
+      options: [Institucional, Tecnológico, Operativo, Social, Privacidad, Del proyecto]
+    validations:
+      required: true
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción del riesgo
+      description: ¿Qué podría ocurrir y con qué consecuencias?
+    validations:
+      required: true
+  - type: dropdown
+    id: probabilidad
+    attributes:
+      label: Probabilidad (1–5)
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: dropdown
+    id: impacto
+    attributes:
+      label: Impacto (1–5)
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Evidencia o señal
+      description: Cita IDs (OBS-, ENT-, EV-). Si no hay evidencia, indícalo.
+  - type: textarea
+    id: mitigacion
+    attributes:
+      label: Mitigación propuesta
