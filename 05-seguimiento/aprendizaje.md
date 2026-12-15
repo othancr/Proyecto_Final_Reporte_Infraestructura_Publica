@@ -25,6 +25,6 @@ Son reflexiones de diseño asistidas por IA, no resultados empíricos.
 
 ## Cierre de mi revisión humana — 14 de diciembre de 2026
 
-Revisé la totalidad del repositorio de InfraReporte 2.0. Confirmé que no tengo comentarios adicionales ni correcciones. Los aprendizajes de diseño registrados quedan disponibles como base para continuar el proyecto; la revisión de la documentación no modifica el estado de las hipótesis ni constituye evidencia experimental.
+La revisión humana de InfraReporte 2.0 consta en el [registro único de revisión](../08-comunicacion/retroalimentacion.md). Los aprendizajes de diseño registrados quedan disponibles como base para continuar el proyecto; la revisión de la documentación no modifica el estado de las hipótesis ni constituye evidencia experimental.
 
 No se han registrado comentarios de docentes, ciudadanos o instituciones para este proyecto. [Registro de revisión](../08-comunicacion/retroalimentacion.md) · [CHANGELOG](../CHANGELOG.md).

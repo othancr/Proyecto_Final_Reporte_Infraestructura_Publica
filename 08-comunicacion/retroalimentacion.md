@@ -1,5 +1,7 @@
 # Revisión crítica y retroalimentación
 
+Las revisiones críticas fueron asistidas por IA; no sustituyen retroalimentación independiente de docentes, ciudadanía o instituciones ni validación empírica.
+
 ## Revisión asistida por IA — diseño inicial
 
 | Pregunta crítica | Hallazgo | Cambio aplicado |
@@ -30,4 +32,4 @@ Revisé la totalidad del repositorio de InfraReporte 2.0 y confirmé que no teng
 
 **Correcciones solicitadas en esta revisión:** ninguna. No se han registrado comentarios externos de docentes, ciudadanía o instituciones. Esta confirmación es una revisión de los entregables; no equivale a una prueba empírica con participantes ni a una certificación independiente de cada funcionalidad.
 
-No quedan ajustes de comunicación abiertos para la entrega. La validación de criterios, pruebas con usuarios, acuerdos institucionales y funciones avanzadas corresponde a la evolución futura. Registrar futuros cambios en [CHANGELOG](../CHANGELOG.md).
+Al cerrar la versión 2.0 no quedaban ajustes de comunicación solicitados. La revisión posterior 2.1 constituye una nueva iteración. La validación de criterios, pruebas con usuarios, acuerdos institucionales y funciones avanzadas corresponde a la evolución futura. Registrar futuros cambios en [CHANGELOG](../CHANGELOG.md).

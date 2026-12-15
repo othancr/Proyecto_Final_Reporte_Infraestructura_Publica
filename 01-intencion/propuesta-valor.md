@@ -1,8 +1,10 @@
 # Propuesta de valor
 
+**[SUPUESTO] Los beneficios esperados no están medidos ni validados empíricamente.** La demo muestra posibilidades de diseño, no evidencia de impacto.
+
 Con InfraReporte, propongo transformar la manera en que los ciudadanos reportan incidencias y solicitan mejoras en sus comunidades, mediante una plataforma digital unificada que facilite la geolocalización, clasificación, priorización y seguimiento de los reportes.
 
-Mi objetivo es fortalecer la participación ciudadana, promover la transparencia institucional y facilitar una gestión más eficiente y preventiva de los servicios públicos, utilizando la información como fundamento para la toma de decisiones.
+Busco contribuir a la participación ciudadana, la transparencia institucional y una gestión más eficiente y preventiva de los servicios públicos. IND-06 es un indicador propuesto de trazabilidad institucional, aún no medido; la eficiencia institucional y la prevención no cuentan todavía con indicadores específicos ni hipótesis formales.
 
 | Característica | Valor esperado | Alcance 2.0 |
 |---|---|---|

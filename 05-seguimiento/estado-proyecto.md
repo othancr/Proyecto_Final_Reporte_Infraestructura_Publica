@@ -2,7 +2,7 @@
 
 **InfraReporte 2.0** — propuesta académica individual, Costa Rica.
 
-**Cierre académico: 14 de diciembre de 2026.** Revisé la totalidad del repositorio y confirmé que no tengo comentarios adicionales ni correcciones. Los entregables académicos están completos y listos para entrega.
+**Cierre académico de 2.0: 14 de diciembre de 2026.** Cierro el entregable de diseño y documentación; el problema sigue sin validar y las incertidumbres críticas INC-02, INC-05, INC-06 e INC-07 permanecen abiertas. Ver [registro de revisión humana](../08-comunicacion/retroalimentacion.md).
 
 | Dimensión | Estado |
 |---|---|
@@ -20,11 +20,11 @@
 | Estructura, documentación y cuatro temas del curso | Completado |
 | Prototipo 2.0, diagramas, tablero y presentación | Completado |
 | Revisión de consistencia y visibilidad pública | Completado |
-| Mi revisión humana de la totalidad del repositorio | Confirmada, sin observaciones ni correcciones |
+| Revisión humana de 2.0 | [Registro único](../08-comunicacion/retroalimentacion.md) |
 | Preparación del entregable final | Completada; enlace público listo |
-| Correcciones académicas abiertas | Ninguna |
+| Correcciones académicas abiertas al cierre de 2.0 | Ninguna en ese momento; revisión posterior registrada aparte |
 
-La comprobación de referencia del workflow finalizó con cero errores sobre el commit 9ca83da. No se acredita una evaluación oficial del profesor ni la entrega formal del enlace.
+La comprobación histórica de referencia del workflow finalizó con cero errores sobre el commit 9ca83da. No se acredita una evaluación oficial del profesor ni la entrega formal del enlace.
 
 ## Continuidad del proyecto — fuera del cierre académico
 

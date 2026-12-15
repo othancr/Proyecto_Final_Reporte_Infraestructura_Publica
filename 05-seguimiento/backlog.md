@@ -1,6 +1,6 @@
 # Backlog — cierre académico y evolución futura
 
-**14 de diciembre de 2026.** Confirmé mi revisión de la totalidad del repositorio sin comentarios adicionales ni correcciones. Las actividades de preparación del proyecto final están cerradas; la investigación futura se conserva para permitir que el proyecto evolucione.
+**14 de diciembre de 2026.** Cierro el entregable de diseño y documentación de 2.0; el problema sigue sin validar y las incertidumbres críticas INC-02, INC-05, INC-06 e INC-07 permanecen abiertas. Ver [revisión humana](../08-comunicacion/retroalimentacion.md).
 
 ## Actividades de preparación académica
 
@@ -9,10 +9,10 @@
 | BL-01 | Formular problema, propuesta e hipótesis | Alta | Documentada |
 | BL-02 | Diseñar sistema, indicadores y experimentos | Alta | Documentada |
 | BL-03 | Diseñar prototipo demostrativo y comunicación | Alta | Documentada |
-| BL-08 | Revisar entregables y enlaces públicos | Alta | Completada; revisión humana confirmada y consistencia verificada |
+| BL-08 | Revisar entregables y enlaces públicos | Alta | Completada en 2.0; ver [registro de revisión](../08-comunicacion/retroalimentacion.md) |
 | BL-09 | Ampliar catálogo, tipos, prioridad y mapa ficticio | Alta | Completada en la demo 2.0 |
 
-**Actividades académicas abiertas: ninguna.** El enlace público está listo para entrega individual; no se afirma que haya sido enviado al profesor.
+**Actividades académicas abiertas al cierre de 2.0: ninguna en ese momento.** El enlace público está listo para entrega individual; no se afirma que haya sido enviado al profesor.
 
 ## Preguntas para investigaciones futuras
 
