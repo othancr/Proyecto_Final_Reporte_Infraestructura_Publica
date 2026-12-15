@@ -1,48 +1,17 @@
-name: Experimento
-description: Proponer o documentar un experimento para reducir incertidumbre
+name: Experimento académico
+description: Diseñar una prueba con datos ficticios y consentimiento cuando corresponda
 title: "[Experimento] "
-labels: ["tipo:experimento"]
 body:
-  - type: markdown
+  - type: textarea
+    id: metodo
     attributes:
-      value: |
-        ⚠️ Proyecto ficticio. Usa también `templates/experimento.md`. Los criterios de éxito se definen **antes** de ejecutar y no se modifican después.
-  - type: input
-    id: hipotesis
-    attributes:
-      label: Hipótesis asociadas
-      placeholder: H-04, H-09
+      label: Pregunta, hipótesis, muestra, método y criterios previos
     validations:
       required: true
   - type: textarea
-    id: pregunta
+    id: proteccion
     attributes:
-      label: Pregunta de investigación
+      label: Privacidad, accesibilidad, limitaciones y estado
+      description: No incluir reportes reales ni información personal.
     validations:
       required: true
-  - type: textarea
-    id: metodologia
-    attributes:
-      label: Metodología
-      description: Diseño, muestra, intervención, control, variables y análisis previsto.
-    validations:
-      required: true
-  - type: textarea
-    id: criterios
-    attributes:
-      label: Criterios de éxito
-      value: |
-        | Criterio | Umbral |
-        |---|---|
-        | C1 | |
-    validations:
-      required: true
-  - type: textarea
-    id: etica
-    attributes:
-      label: Consideraciones éticas y de privacidad
-  - type: dropdown
-    id: dimension
-    attributes:
-      label: Dimensión principal que informa
-      options: [Aprendizaje, Transformación, Valor, Ejecución]

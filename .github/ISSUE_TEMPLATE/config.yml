@@ -1,5 +1,5 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
-  - name: Reglas para agentes de IA y colaboradores
-    url: https://github.com/Universidad-Cenfotec/cita-agil-innovacion/blob/main/AGENTS.md
-    about: Lee AGENTS.md antes de proponer cambios al proyecto.
+  - name: Reglas para colaborar en InfraReporte
+    url: https://github.com/othancr/Proyecto_Final_Reporte_Infraestructura_Publica/blob/main/AGENTS.md
+    about: Proyecto académico; no se reciben reportes reales ni datos personales.

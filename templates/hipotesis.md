@@ -1,26 +1,12 @@
 # Plantilla · Hipótesis
 
-> Copia este bloque en [01-intencion/hipotesis.md](../01-intencion/hipotesis.md) con el siguiente ID disponible (`H-XX`). No borres hipótesis existentes.
+Agregar al [tablero de hipótesis](../01-intencion/hipotesis.md).
 
-### H-XX
+- ID:
+- Enunciado: si se aplica una intervención, se espera un resultado medible en una población.
+- Origen y naturaleza de la evidencia:
+- Indicador, experimento, criterio previo de respaldo y contradicción:
+- Condición de evaluación inconclusa:
+- Riesgos y estado:
 
-**Enunciado:** Si _[acción o condición]_, entonces _[resultado observable]_ en _[población]_, medido como _[indicador]_.
-
-- **Origen:** ¿de qué observación, evidencia o supuesto surge? (enlaza `OBS-`, `ENT-`, `EV-` o indica "supuesto del equipo")
-- **Tipo de afirmación:** causal · descriptiva · de sistema
-- **Criterio de evaluación (definir ANTES del experimento):**
-  - Se respalda si: …
-  - Se contradice si: …
-  - Es no concluyente si: …
-- **Experimento propuesto:** `EXP-XXX` o "por diseñar"
-- **Estado:** Pendiente de evaluación
-- **Riesgo de estar equivocados:** ¿qué decisión tomaríamos mal si la hipótesis es falsa?
-- **Relacionada con:** incertidumbres (`INC-`), riesgos (`R-`), actores (`ACT-`)
-
-## Lista de verificación
-
-- [ ] Es falsable: existe un resultado que la contradiría.
-- [ ] Nombra una población y un indicador concretos.
-- [ ] No presupone la solución tecnológica como fin.
-- [ ] Se agregó al tablero de estado de `hipotesis.md`.
-- [ ] Se actualizó `07-visualizaciones/evolucion-proyecto.md`.
+No confundir la meta con un resultado.
